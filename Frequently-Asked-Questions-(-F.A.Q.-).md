@@ -51,3 +51,7 @@ BackGround are the effects behind the Object such as BackGround, Shadow and AO(g
 ForeGround are the effects over/above the Object such as AO(object) and Specularity(Tint and Direct), which ranges from FG1(lowest) to FG3(topmost) layers. All ForeGround Layers are Above all other layer sets.
 Also if you make a good mask for a material or other send me word and I can consider it to be added.
 <br/>
+
+## Pigment.O stopped updating the current active color
+If there is no ulterior reason for the plugin to not work ( like code tampering or a Krita update that breaks compatibility ) the reason would be most likely reason is that your have "Color Harmonies" or a "Lock" active. Deactivate them to resume the update cycle as normal. This happens so a Krita color change does not break your currently selected colors or restrictions.
+<br/>
