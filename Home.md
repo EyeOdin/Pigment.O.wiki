@@ -5,7 +5,7 @@ On boot Pigment.O will look like this and pure black is selected with HSV panel 
 On boot Pigment.S will look like this and it looks empty because it requires document to generate maps
 
 # .O User Interface
-- **Header** : Display selected color or range
+- **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Display selected color or range
 - **Panel** : Graphical user interface to select color within a certain color space and geometry
 - **Channel** : Slider and Value system to select color more precisely
 - **Mixer** : Slider to mix any color pair within any color space
