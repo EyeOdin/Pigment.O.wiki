@@ -15,11 +15,11 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 - **History** : List of all colours that the picker has gone though so they can be selected again
 
 # .S User Interface
-- **Channel List** - sadf
-- **Channel Display** - sadf
-- **Mode** - asd
-- **Generate** - asd
-- **TIC** - asd
+- **Sample List** - Generated sample list
+- **Sample Display** - Selecting a sample to display
+- **Mode** - Colour space to use to generate the samples
+- **Generate** - Calculate the samples with the given colour space
+- **TIC** - Total Ink Coverage of the image or the expected amount
 
 # Settings Tabs
 Various options that affect Pigment.O
