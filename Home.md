@@ -1,9 +1,7 @@
 Pigment.O is a color picker that abstracts color enabling it to work universally in any color space at the same time. And by being agnostic it can act regardless of the scale and maintain it precision due to it's process allowing color conversions regardless of the color space the document favors.
 
 # Default State
-
 On boot Pigment.O will look like this and pure black is selected with HSV panel and channels
-
 On boot Pigment.S will look like this and it looks empty because it requires document to generate maps
 
 # .O User Interface
