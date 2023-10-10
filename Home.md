@@ -11,11 +11,11 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 
 # .O User Interface
 - **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Display selected color or range
-- **Panel** : Graphical user interface to select color within a certain color space and geometry
-- **Channel** : Slider and Value system to select color more precisely
-- **Mixer** : Slider to mix any color pair within any color space
-- **Pin** : Save colors so they can be reused again and even be called with shortcuts
-- **History** : List of all colors that the picker has gone though so they can be selected again
+- **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical user interface to select color within a certain color space and geometry
+- **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Slider and Value system to select color more precisely
+- **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Slider to mix any color pair within any color space
+- **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors so they can be reused again and even be called with shortcuts
+- **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of all colors that the picker has gone though so they can be selected again
 - **Mode** : Read and Write mode
 - **Fill Pixel** : Instant fill with active color
 - **Color Selection** : Select color range defined by the selection channels
