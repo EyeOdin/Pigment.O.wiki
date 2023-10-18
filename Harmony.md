@@ -7,6 +7,6 @@ When Harmony is selected a extra set of options will come into display
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_header_2.png?raw=true)
 
-# Harmony Context
+# Context Menu
 - **Harmony Rule** : Select between Monochromatic, Complementary, Analogous, Triadic and Tetradic
 - **Edit** : Allows to edit the position of each harmony color
