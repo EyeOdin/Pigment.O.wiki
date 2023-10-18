@@ -9,5 +9,5 @@ While selecting colors with Pigmento they will not be added to the history until
 - **LMB** : Reselects a color from history
 - **Wheel** : Scroll through the entire list of colors
 
-# History Context
+# Context Menu
 - **Clear** : Clears the history list from memory
