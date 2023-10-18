@@ -8,7 +8,7 @@ When Pigmento is processing something the header will act as a progress bar.
 
 # Context Menu
 - **FG-BG Swap** : Swap the foreground and background color
-- **FG/BG active** : Set as the active color the foreground or background color
+- **FG/BG active** : Set as the active color the foreground or background color ( useful for vector layers )
 - **Random** : Select a random color
 - **Complementary** : Considering the wheel mode and wheel space calculates the complementary color
 - **Analyse** : From the document analyse the colors and the results will be displayed in the panels if analyse display is active
