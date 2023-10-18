@@ -1,4 +1,3 @@
-# List
 History will keep track of all selected colors by Krita.
 Each new color will have a new item block added to the list and this list grows the more colors are selected by Krita.
 While selecting colors with Pigmento they will not be added to the history until the user finishes selecting and exists the plugins area.
