@@ -2,10 +2,10 @@ Harmony is a color set that respects the Harmony Rule. This set can be edited to
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_header_2.png?raw=true)
 
-# UI
+# Interface
 When Harmony is selected a extra set of options will come into display
-- **Harmony Set** : Set of harmony colors where clicking will select the given harmony color
-- **Harmony Range** : Determines the spacing between each harmony color
+- **Harmony Set** : Set of harmony colors where clicking will select the given harmony color index
+- **Harmony Range** : Determines the spacing between each harmony color relative to the selected index
 
 # Context Menu
 - **Harmony Rule** : Select between Monochromatic, Complementary, Analogous, Triadic and Tetradic
