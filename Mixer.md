@@ -12,11 +12,7 @@ Mixers are sliders the select the amount of mix between two selected colors. The
 - **LMB hold and drag up** : Apply the current pin color as an active color
 - **LMB hold and drag down** : Save the current active color to the pin
 - **Ctrl + Shift + Alt + LMB** : Clear the pin color that was saved
-
-# Context Menu
-- **Apply** : Apply the current pin color as an active color
-- **Save** : Save the current active color to the pin
-- **Clear** : Clear the pin color that was saved
+- **RMB** : Pin context menu ( Apply, Save and Clear )
 
 # Settings
 - **Mode** : Select the color space used to mix colors
