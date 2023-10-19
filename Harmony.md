@@ -1,6 +1,6 @@
 Harmony is a color set that respects the Harmony Rule. This set can be edited to have a custom relation between each. This harmony set are panel independent.
 
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_header_2.png?raw=true)
+![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_header_2.png?raw=true)
 
 # Interface
 When Harmony is selected a extra set of options will come into display
