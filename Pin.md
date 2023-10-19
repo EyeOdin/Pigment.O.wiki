@@ -9,4 +9,4 @@ Pin is a mini palette of colors that can be reused.
 - **RMB** : Pin context menu ( Apply, Save and Clear )
 
 # Shortcuts
-- **Color0 - Color10** : Use actions to apply the pin color with the same index
+- **Color0 - Color10** : Apply the pin color with the same index
