@@ -9,8 +9,8 @@ Mixers are sliders that mix two given colors. All mixing channels respect the co
 - **Alt + LMBx2** : Reset amount of division points
 
 # Interface Pin
-- **LMB hold and drag up** : Apply pin color as active color
-- **LMB hold and drag down** : Save active color as pin color
+- **LMB hold + drag up** : Apply pin color as active color
+- **LMB hold + drag down** : Save active color as pin color
 - **Ctrl + Shift + Alt + LMB** : Clean saved pin color
 - **RMB** : Pin context menu ( Apply, Save and Clean )
 
