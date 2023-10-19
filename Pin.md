@@ -8,5 +8,5 @@ Pin is a mini palette of colors that can be reused. When the active color matche
 - **Ctrl + Shift + Alt + LMB** : Clean saved pin color
 - **RMB** : Pin context menu ( Apply, Save and Clean )
 
-# Actions
+# Action
 - **Pin 00 - Pin 10** : Apply the pin color as active color
