@@ -1,6 +1,6 @@
 Mixers are sliders the select the amount of mix between two selected colors. The mixing respects the color space selected and it's representation.
 
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_mixer.png?raw=true)
+![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_mixer.png?raw=true)
 
 # Interface Mixer
 - **LMB** : Select amount of mix
