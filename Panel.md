@@ -111,9 +111,9 @@ Context menu
 - **Interpolation** : Color space used for interpolation
 - **Dimension** : Dot panel matrix size
 - **Edit** : Display pin colors used for mixing and swap order option
-    - **LMB hold and drag up** : Apply the current pin color as an active color
-    - **LMB hold and drag down** : Save the current active color to the pin
-    - **Ctrl + Shift + Alt + LMB** : Clean the pin color that was saved
+    - **LMB hold + drag up** : Apply pin color as active color
+    - **LMB hold + drag down** : Save active color as pin color
+    - **Ctrl + Shift + Alt + LMB** : Clean saved pin color
     - **RMB** : Pin context menu ( Apply, Save and Clean )
 - **Zorn Palette** : Reset into default color palette ( Yellow Ochre, Cadmium Red, Titanium White and Ivory Black )
 
@@ -135,9 +135,9 @@ Context menu
     - **USER** : Empty masks meant for user editing and experimentation
 - **Edit** : Display pin colors used for mixing
     - **Checkbox** : auto selects and saves the active color to the corresponding pin
-    - **LMB hold and drag up** : Apply the current pin color as an active color
-    - **LMB hold and drag down** : Save the current active color to the pin
-    - **Ctrl + Shift + Alt + LMB** : Clean the pin color that was saved
+    - **LMB hold + drag up** : Apply pin color as active color
+    - **LMB hold + drag down** : Save active color as pin color
+    - **Ctrl + Shift + Alt + LMB** : Clean saved pin color
     - **RMB** : Pin context menu ( Apply, Save and Clean )
     - **Alt + LMB drag** : Changes the pin alpha value
 - **Reset** : Reset into default color palette contained inside `color.eo` ( text file )
