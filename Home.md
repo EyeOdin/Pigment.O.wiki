@@ -20,22 +20,21 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 - **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors to mini palette ( Pins )
 - **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of previously active colors ( List )
 - **[Mode](https://github.com/EyeOdin/Pigment.O/wiki/Mode)** : Connection type between Krita and Pigment.O
-- **Fill Pixel** : Instant fill pixels with active color
-- **Color Selection** : Select color range defined by the selection channels range
+- **Fill Pixel** : Toggle for instant fill pixels with active color
+- **Color Selection** : Select color range defined by the selection channel range
 - **Settings** : Open Settings
 
 # Interface for Pigment.S
-- **Sample List** - Generated sample list
-- **Sample Display** - Selecting a sample to display
-- **Mode** - Color space to use to generate the samples
-- **Generate** - Calculate the samples with the given color space
-- **TIC** - Total Ink Coverage of the image or the expected amount
+- **Sample List** : Generated sample list
+- **Sample Display** : Selected sample display
+- **Mode** : Color space used sample generation
+- **Generate** : Generate sample maps with the given color space
+- **TIC Slider** : Total Ink Coverage value
+- **TIC Value** : Total Ink Coverage value
 
-# Settings Tabs
+# Settings
 Various options that affect Pigment.O
-- **Option** : General options
-- **Color** : Channels options
-- **System** : Internal options
-
-# Supported Color Spaces
-A, RGB, CMY, CMYK, RYB, YUV, HSV, HSL, HSY, ARD, XYZ, XYY, LAB, LCH
+- **Header** : Activate various sections of the UI ( Panels are always active )
+- **Tab Option** : Options for the UI
+- **Tab Color** : Options for the channels and color spaces
+- **Tab System** : Options for the plugin
