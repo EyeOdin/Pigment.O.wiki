@@ -5,7 +5,7 @@ Fill is a display.
 A solid block of color that can be used as a support display for Krita's active color.
 It has no interaction.
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_fill.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_fill.png?raw=true" width="400">
 
 ## Square
 Square is a selector.
@@ -19,7 +19,7 @@ Displays wheel space ( HSV, HSL, HSY and ARD ).
 - **Alt + LMB** : Select pin
 - **Alt + RMB** : Edit pin
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_square.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_square.png?raw=true" width="400">
 
 ## Hue
 Hue is a selector.
@@ -38,7 +38,7 @@ Context menu
 - **Square** : Square shaped sub-panel ( Wheel Space )
 - **Diamond** : Diamond shaped sub-panel ( HSL only )
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_hue_square.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_hue_square.png?raw=true" width="400">
 
 ## Gamut
 Gamut is a selector.
@@ -64,7 +64,7 @@ Context menu
 - **3 Pie** : Three masks in a shape of a pie ( 6 points )
 - **Reset** : Resets the currently active mask
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_gamut.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_gamut.png?raw=true" width="400">
 
 ## Hexagon
 Hexagon is a selector.
@@ -79,7 +79,7 @@ During Harmony more angles will be displayed.
 - **Alt + LMB** : Select pin
 - **Alt + RMB** : Edit pin
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_hexagon.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_hexagon.png?raw=true" width="400">
 
 ## Luma
 Luma is a selector.
@@ -95,7 +95,7 @@ During Harmony more angles will be displayed.
 - **Alt + LMB** : Select pin
 - **Alt + RMB** : Edit pin
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_luma.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_luma.png?raw=true" width="400">
 
 ## Dot
 Dot is a mixer.
@@ -117,7 +117,7 @@ Context menu
     - **RMB** : Pin context menu ( Apply, Save and Clean )
 - **Zorn Palette** : Reset into default color palette ( Yellow Ochre, Cadmium Red, Titanium White and Ivory Black )
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_dot.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_dot.png?raw=true" width="400">
 
 ## Mask
 Mask is a mixer.
@@ -148,4 +148,4 @@ Creating your own maps
 - New mixing surfaces can be added by users by duplicating one of the folders inside
 - The pin colors in the UI are organized in the same order as the mask maps layers ( Front, Diffuse and Back )
 
-<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_mask.png?raw=true" width="300">
+<img src="https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_panel_mask.png?raw=true" width="400">
