@@ -1,4 +1,4 @@
-Header is the constant display of the active color. When the cursor hovers the header it will display the non-active color too ( foreground=left and background=right ). When Pigmento is processing something the header will act as a progress bar.
+Header is the constant display of the active color. When the cursor hovers the header it will display the non-active color too with foreground at the left side while background will be at the right side. When Pigmento is processing something the header will act as a progress bar.
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_header_1.png?raw=true)
 
