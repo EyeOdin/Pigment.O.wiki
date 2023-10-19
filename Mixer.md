@@ -1,19 +1,19 @@
-Mixers are sliders the select the amount of mix between two selected colors. The mixing respects the color space selected and it's representation.
+Mixers are sliders that mix two given colors. All mixing channels respect the color space mode.
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_mixer.png?raw=true)
 
 # Interface Mixer
 - **LMB** : Select amount of mix
-- **Ctrl + LMB** : Snap to division point
-- **Alt + LMB drag** : Select the amount of division points
-- **Alt + LMBx2** : Reset the amount of division points to the default value
+- **Ctrl + LMB** : Snap to nearby division point
+- **Alt + LMB drag** : Select amount of division points
+- **Alt + LMBx2** : Reset amount of division points
 
 # Interface Pin
-- **LMB hold and drag up** : Apply the current pin color as an active color
-- **LMB hold and drag down** : Save the current active color to the pin
-- **Ctrl + Shift + Alt + LMB** : Clear the pin color that was saved
-- **RMB** : Pin context menu ( Apply, Save and Clear )
+- **LMB hold and drag up** : Apply pin color as active color
+- **LMB hold and drag down** : Save active color as pin color
+- **Ctrl + Shift + Alt + LMB** : Clean saved pin color
+- **RMB** : Pin context menu ( Apply, Save and Clean )
 
 # Settings
-- **Mode** : Select the color space used to mix colors
-- **Number** : Amount of color mixers
+- **Mode** : Color space used in color mixing
+- **Number** : Amount of color mixer channels
