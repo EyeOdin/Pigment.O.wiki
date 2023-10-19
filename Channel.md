@@ -4,9 +4,9 @@ Collection of color spaces sliders and values for precise editing.
 
 # Interaction
 - **LMB** : Select value amount
-- **Ctrl + LMB** : Snap to division point
-- **Alt + LMB drag** : Select the amount of division points
-- **Alt + LMBx2** : Reset the amount of division points to the default value
+- **Ctrl + LMB** : Snap to nearby division point
+- **Alt + LMB drag** : Select amount of division points
+- **Alt + LMBx2** : Reset amount of division points
 
 # Settings
 Select the COLOR tab for all channels settings
