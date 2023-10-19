@@ -6,6 +6,7 @@ While selecting colors with Pigmento they will not be added to the history until
 
 # Interface
 - **LMB** : Reselects a color from history
+- **RMB** : Context menu
 - **Wheel** : Scroll through the entire list of colors
 
 # Context Menu
