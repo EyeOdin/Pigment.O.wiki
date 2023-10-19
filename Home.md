@@ -16,8 +16,12 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 - **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Slider to mix any color pair within any color space
 - **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors so they can be reused again and even be called with shortcuts
 - **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of all colors that the picker has gone though so they can be selected again
-- **Mode** : Read and Write mode
-- **Fill Pixel** : Instant fill with active color
+- **Mode** : Connection type between Krita and Pigment.O
+    - **On** : Read and Write
+    - **Write** : Write only
+    - **Read** : Read only with Log Viewer docker prints
+    - **Off** : No connection
+- **Fill Pixel** : Instant fill pixels with active color
 - **Color Selection** : Select color range defined by the selection channels range
 - **Settings** : Open Settings
 
