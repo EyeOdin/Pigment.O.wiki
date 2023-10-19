@@ -1,6 +1,6 @@
 Header is the constant display of the color at the top of the plugin. By default it will display the active color and if the cursor hovers the header are it will display the non-active color too. When Pigmento is processing something the header will act as a progress bar.
 
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_header_1.png?raw=true)
+![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_header_1.png?raw=true)
 
 # Context Menu
 - **FG-BG Swap** : Swap the foreground and background color
