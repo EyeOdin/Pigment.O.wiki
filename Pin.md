@@ -5,8 +5,8 @@ Pin is a mini palette of colors that can be reused. When the active color matche
 # Interface
 - **LMB hold and drag up** : Apply the current pin color as an active color
 - **LMB hold and drag down** : Save the current active color to the pin
-- **Ctrl + Shift + Alt + LMB** : Clear the pin color that was saved
-- **RMB** : Pin context menu ( Apply, Save and Clear )
+- **Ctrl + Shift + Alt + LMB** : Clean the pin color that was saved
+- **RMB** : Pin context menu ( Apply, Save and Clean )
 
 # Shortcuts
-- **Color0 - Color10** : Apply the pin color with the same index
+- **Pin 00 to Pin 10** : Apply the pin color with the same index
