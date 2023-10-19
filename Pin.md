@@ -1,4 +1,4 @@
-Pin is a mini palette of colors that can be reused.
+Pin is a mini palette of colors that can be reused. When the active color matches a pin, that pin will be highlighted.
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_pin.png?raw=true)
 
