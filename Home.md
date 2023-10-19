@@ -1,4 +1,6 @@
-Pigment.O is a color picker that abstracts color enabling it to work universally in any color space at the same time. And by being agnostic it can act regardless of the scale and maintain it precision due to it's process allowing color conversions regardless of the color space the document favors.
+Pigment.O is a color picker and mixer docker that abstracts color enabling it to work universally in any color space at the same time. And by being agnostic it can act regardless of the scale and maintain precision regardless of the color space the document favors.
+
+It also comes bundled with Pigment.S that is a color channels docker which uses the same color management system to produce sample maps from documents. These samples can then be applied to the document as selection masks and converted to suit other purposes.
 
 # Default State
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_boot.png?raw=true)
@@ -9,23 +11,20 @@ On boot Pigment.O will look like this and pure black is selected with HSV panel 
 
 On boot Pigment.S will look like this and it looks empty because it requires document to generate maps
 
-# .O User Interface
-- **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Display selected color or range
-- **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical user interface to select color within a certain color space and geometry
-- **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Slider and Value system to select color more precisely
-- **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Slider to mix any color pair within any color space
-- **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors so they can be reused again and even be called with shortcuts
-- **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of all colors that the picker has gone though so they can be selected again
+# Interface for Pigment.O
+- **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Display active colors ( Display )
+- **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Harmony)** : Display harmony color ( Swatches and Spacing )
+- **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical user interface for colors ( Display, Selectors and Mixers )
+- **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Select colors with precision ( Sliders and Values )
+- **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Mix custom colors with precision ( Sliders and Pins )
+- **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors to mini palette ( Pins )
+- **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of previously active colors ( List )
 - **Mode** : Connection type between Krita and Pigment.O
-    - **On** : Read and Write
-    - **Write** : Write only
-    - **Read** : Read only with Log Viewer docker prints
-    - **Off** : No connection
 - **Fill Pixel** : Instant fill pixels with active color
 - **Color Selection** : Select color range defined by the selection channels range
 - **Settings** : Open Settings
 
-# .S User Interface
+# Interface for Pigment.S
 - **Sample List** - Generated sample list
 - **Sample Display** - Selecting a sample to display
 - **Mode** - Color space to use to generate the samples
