@@ -1,4 +1,4 @@
-Harmony is a color swatch that respects the harmony rule and spacing. This swatch can be edited to have a custom relation between each other. Harmony swatches are panel independent.
+Harmony is a color set that respects the harmony rule and spacing. Harmony swatches are panel independent.
 
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_header_2.png?raw=true)
 
