@@ -18,7 +18,7 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 - **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of all colors that the picker has gone though so they can be selected again
 - **Mode** : Read and Write mode
 - **Fill Pixel** : Instant fill with active color
-- **Color Selection** : Select color range defined by the selection channels
+- **Color Selection** : Select color range defined by the selection channels range
 - **Settings** : Open Settings
 
 # .S User Interface
