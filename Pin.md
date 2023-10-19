@@ -3,10 +3,10 @@ Pin is a mini palette of colors that can be reused. When the active color matche
 ![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_pin.png?raw=true)
 
 # Interface
-- **LMB hold and drag up** : Apply the current pin color as an active color
-- **LMB hold and drag down** : Save the current active color to the pin
-- **Ctrl + Shift + Alt + LMB** : Clean the pin color that was saved
+- **LMB hold + drag up** : Apply pin color as active color
+- **LMB hold + drag down** : Save active color as pin color
+- **Ctrl + Shift + Alt + LMB** : Clean saved pin color
 - **RMB** : Pin context menu ( Apply, Save and Clean )
 
-# Shortcuts
-- **Pin 00 to Pin 10** : Apply the pin color with the same index
+# Actions
+- **Pin 00 - Pin 10** : Apply the pin color as active color
