@@ -19,7 +19,7 @@ On boot Pigment.S will look like this and it looks empty because it requires doc
 - **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Mix custom colors with precision ( Sliders and Pins )
 - **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors to mini palette ( Pins )
 - **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of previously active colors ( List )
-- **Mode** : Connection type between Krita and Pigment.O
+- **[Mode](https://github.com/EyeOdin/Pigment.O/wiki/Mode)** : Connection type between Krita and Pigment.O
 - **Fill Pixel** : Instant fill pixels with active color
 - **Color Selection** : Select color range defined by the selection channels range
 - **Settings** : Open Settings
