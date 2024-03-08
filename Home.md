@@ -1,40 +1,86 @@
-Pigment.O is a color picker and mixer docker that abstracts color enabling it to work universally in any color space at the same time. And by being agnostic it can act regardless of the scale and maintain precision regardless of the color space the document favors.
+# Introduction
 
-It also comes bundled with Pigment.S that is a color channels docker which uses the same color management system to produce sample maps from documents. These samples can then be applied to the document as selection masks and converted to suit other purposes.
+Pigment.O is a color picker and color managment tool. The color agnostic core allows compatibility between various color spaces regadless of the guiding color space and depth of the active document. This level of color abstraction allows for independant scalability.
 
-# Default State
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_boot.png?raw=true)
+<br/>
 
-On boot Pigment.O will look like this and pure black is selected with HSV panel and channels
+# Interface
 
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_s_boot.png?raw=true)
+After installation the docker will present itself in HSV color space.
 
-On boot Pigment.S will look like this and it looks empty because it requires document to generate maps
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_interface.png)
 
-# Interface for Pigment.O
-- **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Display active colors ( Display )
-- **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Harmony)** : Display harmony color ( Swatches and Spacing )
-- **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical user interface for colors ( Display, Selectors and Mixers )
-- **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Select colors with precision ( Sliders and Values )
-- **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Mix custom colors with precision ( Sliders and Pins )
-- **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Save colors to mini palette ( Pins )
-- **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : List of previously active colors ( List )
-- **[Mode](https://github.com/EyeOdin/Pigment.O/wiki/Mode)** : Connection type between Krita and Pigment.O
-- **Fill Pixel** : Toggle for instant fill pixels with active color
-- **Color Selection** : Select color range defined by the selection channel range
-- **Settings** : Open Settings
+* **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Color display ( Foreground and Background )
+* **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Harmony)** : Harmony swatch
+* **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical interface ( Displays, Selectors and Mixers )
+* **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Channels for various color spaces
+* **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Mixer for various color spaces
+* **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Pin color palette
+* **[History](https://github.com/EyeOdin/Pigment.O/wiki/History)** : History of color selected
+* **Mode** : Update cycle mode
+    * **ON** : Read=True and Write=True
+    * **WRITE** : Read=False and Write=True
+    * **READ** : Read=True and Write=False ( for Krita troubleshooting with Logviewer prints )
+    * **OFF** : Read=False and Write=False
+* **Icons** : Various operations
+    * **Fill Pixel** : Fill pixels with active color
+    * **Color Selection** : Select with the given color range
+    * **Document Analyse** : Analyse the document color data
+* **Label** : Display information while editing
+* **Code** : Display numbers ( Hex-code and CMYK sum )
+* **Settings** : Opens the settings dialog
 
-# Interface for Pigment.S
-- **Sample List** : Generated sample list
-- **Sample Display** : Selected sample display
-- **Mode** : Color space used sample generation
-- **Generate** : Generate sample maps with the given color space
-- **TIC Slider** : Total Ink Coverage value
-- **TIC Value** : Total Ink Coverage value
+<br/>
 
-# Settings
-Various options that affect Pigment.O
-- **Header** : Activate various sections of the UI ( Panels are always active )
-- **Tab Option** : Options for the UI
-- **Tab Color** : Options for the channels and color spaces
-- **Tab System** : Options for the plugin
+# Settings Tabs
+
+Various options that affect Pigment.O.
+
+* **Harmony** : Toggle Harmony user interface
+* **Channel** : Toggle Channel user interface
+* **Mixer** : Toggle Mixer user interface
+* **Pin** : Toggle Pin user interface
+* **History** : Toggle History user interface
+* **[Tab Option](https://github.com/EyeOdin/Pigment.O/wiki/Tab-Option)** : General options
+* **[Tab Color](https://github.com/EyeOdin/Pigment.O/wiki/Tab-Color)** : Color options
+* **[Tab System](https://github.com/EyeOdin/Pigmtn.O/wiki/Tab-System)** : System options
+* **Manual** : Link to the manual
+* **License** : Link to the license
+
+<br/>
+
+# API - Aplication Programming Interface
+
+Pigment.O allows other scripts or plugins to make requests for color transformations ( using it's own Python based color object ) or even apply colors into Krita using it's color management process.
+
+Import Pigmento
+```python
+import krita
+
+pyid = "pykrita_pigment_o_docker"
+dockers = Krita.instance().dockers()
+for d in dockers:
+    if d.objectName() == pyid:
+        pigment_o = d
+        break
+```
+
+API Commands
+```python
+kac = pigment_o.API_Request_FG( self )
+kbc = pigment_o.API_Request_BG( self )
+name = pigment_o.API_Color_Name( self, hex6 )
+convert = pigment_o.API_Convert_Color( self, mode, var_1, var_2, var_3, var_4, color )
+cor = pigment_o.API_Input_Kelvin( self, kelvin )
+cor = pigment_o.API_Input_Preview( self, mode, var_1, var_2, var_3, var_4 )
+cor = pigment_o.API_Input_Apply( self, mode, var_1, var_2, var_3, var_4 )
+report = pigment_o.API_Image_Analyse( self, qimage )
+```
+
+Input annotation
+```
+string hex6  ( "#123456" )
+string mode  ( "AAA", "RGB", "CMY", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH" )
+float  var_n ( range: 0-1 )
+QImage qimage
+```
