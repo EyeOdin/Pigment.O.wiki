@@ -1,11 +1,14 @@
-Header is the constant display of the active color. When the cursor hovers the header it will display the non-active color too with foreground at the left side while background will be at the right side. When Pigmento is processing something the header will act as a progress bar.
+# Header
 
-![Picture](https://github.com/EyeOdin/Pigment.O/blob/master/pigment_o/PREVIEWS/pigment_o_context_header_1.png?raw=true)
+Header is the constant display of the active color. Hovering the header will display the non active color on one of the sides. Left=Foreground and Right=Background. The header will also serves as a progress bar.
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_header.png)
 
 # Context Menu
-- **FG-BG Swap** : Swap the foreground and background colors
-- **FG/BG Active** : Set as the active color to foreground or background ( useful for vector layers )
-- **Random** : Select a random color
-- **Complementary** : Considering the wheel mode and wheel space it calculates the complementary color
-- **Analyse** : From the current active document it will analyse the colors and display them on selector panels
 
+Right click on the header to access the following menu options.
+
+* **FG-BG Swap** : Swap the foreground and background colors
+* **FG/BG Active** : Set as the active color to foreground or background ( useful for vector layers )
+* **Random** : Select a random color
+* **Complementary** : Considering the wheel mode and wheel space it calculates the complementary color
