@@ -4,9 +4,13 @@ Header is the constant display of the active color. Hovering the header will dis
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_header.png)
 
+# Interaction
+
+* **RMB** : Context menu
+
 # Context Menu
 
-Right click on the header to access the following menu options.
+Right click on the Header to access the following menu options.
 
 * **FG-BG Swap** : Swap the foreground and background colors
 * **FG/BG Active** : Set as the active color to foreground or background ( useful for vector layers )
