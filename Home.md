@@ -12,7 +12,16 @@ After installation the docker will present itself in HSV color space.
 
 * **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Color display ( Foreground and Background )
 * **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Harmony)** : Harmony swatch
-* **[Panel](https://github.com/EyeOdin/Pigment.O/wiki/Panel)** : Graphical interface ( Displays, Selectors and Mixers )
+* **Panel** : Graphical interface ( Display, Selector, Mixer and Channel )
+    * **[Fill](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Fill)** : Display
+    * **[Square](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Square)** : Selector
+    * **[Hue](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Hue)** : Selector
+    * **[Gamut](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Gamut)** : Selector
+    * **[Hexagon](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Hexagon)** : Selector
+    * **[Luma](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Luma)** : Selector
+    * **[Dot](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Dot)** : Mixer
+    * **[Mask](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Mask)** : Mixer
+    * **[Sample](https//github.com/EyeOdin/Pigment.O/wiki/Panel-Sample)** : Channel
 * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Channel)** : Channels for various color spaces
 * **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Mixer)** : Mixer for various color spaces
 * **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Pin)** : Pin color palette
@@ -20,7 +29,7 @@ After installation the docker will present itself in HSV color space.
 * **Mode** : Update cycle mode
     * **ON** : Read=True and Write=True
     * **WRITE** : Read=False and Write=True
-    * **READ** : Read=True and Write=False ( for Krita troubleshooting with Logviewer prints )
+    * **READ** : Read=True and Write=False ( for Krita troubleshooting with **Log Viewer** prints )
     * **OFF** : Read=False and Write=False
 * **Icons** : Various operations
     * **Fill Pixel** : Fill pixels with active color
