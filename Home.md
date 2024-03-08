@@ -51,7 +51,7 @@ Various options that affect Pigment.O.
 
 # API - Aplication Programming Interface
 
-Pigment.O allows other scripts or plugins to make requests for color transformations ( using it's own Python based color object ) or even apply colors into Krita using it's color management process.
+Pigment.O allows other scripts or plugins to make requests for color transformations or even apply colors into Krita using it's color management process. Pigment.O uses it's own color object.
 
 Import Pigmento
 ```python
