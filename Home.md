@@ -51,7 +51,7 @@ Various options that affect Pigment.O.
 
 # API - Aplication Programming Interface
 
-Pigment.O allows other scripts or plugins to make requests for color transformations or even apply colors into Krita using it's color management process. Pigment.O uses it's own color object.
+Pigment.O allows other scripts or plugins to make requests for color transformations or even apply colors into Krita using it's color management process.
 
 Import Pigmento
 ```python
@@ -79,8 +79,9 @@ report = pigment_o.API_Image_Analyse( self, qimage )
 
 Input annotation
 ```
-string hex6  ( "#123456" )
-string mode  ( "AAA", "RGB", "CMY", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH" )
-float  var_n ( range: 0-1 )
-QImage qimage
+string     hex6  : "#123456"
+string     mode  : "AAA", "RGB", "CMY", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH"
+float      var_n : range of 0 - 1
+dictionary color : Pigment.O color object ( can be requested )
+QImage     qimage
 ```
