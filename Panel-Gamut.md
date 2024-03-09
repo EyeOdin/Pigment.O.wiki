@@ -24,7 +24,7 @@ Panel Gamut is a Selector panel.
     * **LMB** : Select color
     * **[PRESSURE] LMB** : Zoom panel with pressure scaling
     * **SHIFT + LMB** : Zoom panel at maximum size
-    * **CTRL + LMB** : Hue shift
+    * **CTRL + LMB** : Other axis shift
     * **ALT + ( LMB or RMB )** : Select Pin and Node
     * **ALT + RMB + Drag** : Edit selected Pin and Node
     * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask Nodes
