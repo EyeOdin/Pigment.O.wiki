@@ -25,13 +25,14 @@ Panel Gamut is a Selector panel.
     * **[PRESSURE] LMB** : Zoom panel with pressure scaling
     * **SHIFT + LMB** : Zoom panel at maximum size
     * **CTRL + LMB** : Hue shift
-    * **ALT + ( LMB or RMB )** : Select Pin
-    * **ALT + RMB + Drag** : Edit selected Pin
+    * **ALT + ( LMB or RMB )** : Select Pin and Node
+    * **ALT + RMB + Drag** : Edit selected Pin and Node
+    * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask Nodes
 * **RMB** : Context menu
 
 # Context Menu
 
-* **None** : No Mask
+* **None** : No Gamut mask Polygon
 * **Triangle** : 1 Polygon with 3 Nodes
 * **Square** : 1 Polygon with 4 Nodes
 * **Circle** : 1 Polygon with 4 Nodes
