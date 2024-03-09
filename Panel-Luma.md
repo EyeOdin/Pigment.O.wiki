@@ -1,6 +1,6 @@
 # Panel Luma
 
-Panel Luma is a Selector panel.
+Panel Luma is a Selector panel. The middle cross represents the neutral gray point. The hexagon is the edge of primary and secondary colors in HSV.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_luma.png)
 
@@ -15,6 +15,7 @@ Panel Luma is a Selector panel.
 
 # Variations
 
+* **Harmony** : True
 * **Wheel** : False
 * **Space** : YUV
 * **Analyse** : True
