@@ -35,3 +35,10 @@ Panel Mask is a Mixer panel. Created to be a dynamic and mutable color mixing su
     * **SAVE** : Save color from active color
     * **CLEAN** : Clean color to None
 * **SHIFT + CTRL + ALT + LMB** : Clean color to None
+
+# Variations
+
+* **Harmony** : False
+* **Wheel** : False
+* **Space** : False
+* **Analyse** : False
