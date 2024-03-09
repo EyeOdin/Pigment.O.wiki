@@ -12,13 +12,30 @@ Panel Square is a Selector panel.
 
 # Interaction
 
-* **LMB** : Select color
-    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
-    * **SHIFT + LMB** : Zoom panel at maximum size
-    * **CTRL + LMB** : Hue shift
+* **WHEEL** : Hue circle section
+    * **LMB** : Select hue
+    * **SHIFT + LMB** : Snap by 1 degree
+    * **CTRL + LMB** : Snap by 5 degree
+    * **RMB** : Context menu
+* **SHAPE** : Geometric Shape section
+    * **LMB** : Select color
+        * **[PRESSURE] LMB** : Zoom panel with pressure scaling
+        * **SHIFT + LMB** : Zoom panel at maximum size
+        * **CTRL + LMB** : Hue shift
+
+# Context Menu
+
+* **None** : Toggle shape None
+* **Triangle** : Toggle shape Triangle
+* **Square** : Toggle shape Square
+* **Diamond** : Toggle shape Diamond
 
 # Variations
 
-* **Wheel** : False
-* **Space** : HSV, HSL, HCY and ARD
+* **Wheel** : Digital and Analog
+* **Space** : 
+    * **None** : None
+    * **Triangle** : HSL
+    * **Square** : HSV, HSL, HCY and ARD
+    * **Diamond** : HSL
 * **Analyse** : True
