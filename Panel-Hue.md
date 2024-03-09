@@ -1,6 +1,7 @@
 # Panel Square
 
-Panel Square is a Selector panel.
+Panel Square is a Selector panel. Switchable Shape with the context menu. 
+.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_none.png)
 
@@ -34,6 +35,7 @@ Panel Square is a Selector panel.
 
 # Variations
 
+* **Harmony** : True
 * **Wheel** : Digital and Analog
 * **Space** : Color space in display
     * **None** : None
