@@ -19,9 +19,11 @@ Panel Square is a Selector panel.
     * **RMB** : Context menu
 * **SHAPE** : Geometric Shape section
     * **LMB** : Select color
-        * **[PRESSURE] LMB** : Zoom panel with pressure scaling
-        * **SHIFT + LMB** : Zoom panel at maximum size
-        * **CTRL + LMB** : Hue shift
+    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
+    * **SHIFT + LMB** : Zoom panel at maximum size
+    * **CTRL + LMB** : Hue shift
+    * **ALT + ( LMB or RMB )** : Select Pin
+    * **ALT + RMB + Drag** : Edit selected Pin
 
 # Context Menu
 
@@ -33,7 +35,7 @@ Panel Square is a Selector panel.
 # Variations
 
 * **Wheel** : Digital and Analog
-* **Space** : 
+* **Space** : Color space in display
     * **None** : None
     * **Triangle** : HSL
     * **Square** : HSV, HSL, HCY and ARD
