@@ -1,6 +1,6 @@
 # Panel Dot
 
-Panel Dot is a Selector panel.
+Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_dot_none.png)
 
@@ -10,6 +10,8 @@ Panel Dot is a Selector panel.
 
 * **GRID** : Grid mixer section
     * **LMB** : Select dot color
+    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
+    * **SHIFT + LMB** : Zoom panel at maximum size
     * **RMB** : Context menu
 * **EDIT** : Edit mixer section
     * **Pin 1** : Pin color 1
