@@ -52,7 +52,7 @@ Various options that affect Pigment.O.
 * **History** : Toggle History user interface
 * **[Tab Option](https://github.com/EyeOdin/Pigment.O/wiki/Tab-Option)** : General options
 * **[Tab Color](https://github.com/EyeOdin/Pigment.O/wiki/Tab-Color)** : Color options
-* **[Tab System](https://github.com/EyeOdin/Pigmtn.O/wiki/Tab-System)** : System options
+* **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/Tab-System)** : System options
 * **Manual** : Link to the manual
 * **License** : Link to the license
 
