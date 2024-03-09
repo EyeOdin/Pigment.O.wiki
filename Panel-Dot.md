@@ -54,3 +54,10 @@ Panel Dot is a Mixer panel. Idealized for skin tone mixing.
     * **SAVE** : Save color from active color
     * **CLEAN** : Clean color to None
 * **SHIFT + CTRL + ALT + LMB** : Clean color to None
+
+# Variations
+
+* **Harmony** : False
+* **Wheel** : False
+* **Space** : False
+* **Analyse** : False
