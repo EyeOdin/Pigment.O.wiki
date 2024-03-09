@@ -25,6 +25,8 @@ Panel Gamut is a Selector panel.
     * **[PRESSURE] LMB** : Zoom panel with pressure scaling
     * **SHIFT + LMB** : Zoom panel at maximum size
     * **CTRL + LMB** : Hue shift
+    * **ALT + ( LMB or RMB )** : Select Pin
+    * **ALT + RMB + Drag** : Edit selected Pin
 * **RMB** : Context menu
 
 # Context Menu
