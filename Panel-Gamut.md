@@ -1,47 +1,43 @@
-# Panel Gamut
+# Panel Square
 
-Panel Gamut is a Selector panel.
+Panel Square is a Selector panel.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_hsv.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_none.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_triangle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_triangle.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_square.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_square.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_circle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_2circle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_3pie.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_diamond.png)
 
 # Interaction
 
 * **WHEEL** : Hue circle section
     * **LMB** : Select hue
-    * **SHIFT + LMB** : Zoom panel at maximum size
+    * **SHIFT + LMB** : Snap by 1 degree
     * **CTRL + LMB** : Snap by 5 degree
-* **GAMUT** : Gamut section
+    * **RMB** : Context menu
+* **SHAPE** : Geometric Shape section
     * **LMB** : Select color
     * **[PRESSURE] LMB** : Zoom panel with pressure scaling
     * **SHIFT + LMB** : Zoom panel at maximum size
     * **CTRL + LMB** : Other axis shift
-    * **ALT + ( LMB or RMB )** : Select Pin and Node
-    * **ALT + RMB + Drag** : Edit selected Pin and Node
-    * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask Nodes
-* **RMB** : Context menu
+    * **ALT + ( LMB or RMB )** : Select Pin
+    * **ALT + RMB + Drag** : Edit selected Pin
 
 # Context Menu
 
-* **None** : No Gamut mask Polygon
-* **Triangle** : 1 Polygon with 3 Nodes
-* **Square** : 1 Polygon with 4 Nodes
-* **Circle** : 1 Polygon with 4 Nodes
-* **2 Circle** : 2 Polygon with 8 Nodes
-* **3 Pie** : 3 Polygon with 6 Nodes
-* **Reset** : Reset the active Mask
+* **None** : Toggle shape None
+* **Triangle** : Toggle shape Triangle
+* **Square** : Toggle shape Square
+* **Diamond** : Toggle shape Diamond
 
 # Variations
 
 * **Wheel** : Digital and Analog
-* **Space** : HSV, HSL, HCY and ARD
+* **Space** : Color space in display
+    * **None** : None
+    * **Triangle** : HSL
+    * **Square** : HSV, HSL, HCY and ARD
+    * **Diamond** : HSL
 * **Analyse** : True
