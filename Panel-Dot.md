@@ -41,7 +41,7 @@ Panel Dot is a Selector panel.
     * **19 x 19** : 19x19 grid
     * **21 x 21** : 21x21 grid
 * **Edit** : Toggle edit mixer
-* **Zorn Palette** : Reset pallet to the Anders Zorn skin palette
+* **Zorn Palette** : Reset palette to the Anders Zorn skin palette
 
 # Pin Color
 
