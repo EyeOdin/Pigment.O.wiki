@@ -1,6 +1,6 @@
 # Panel Gamut
 
-Panel Gamut is a Selector panel.
+Panel Gamut is a Selector panel. Switchable Gamut Mask with the context menu. 
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_hsv.png)
 
@@ -42,6 +42,7 @@ Panel Gamut is a Selector panel.
 
 # Variations
 
+* **Harmony** : True
 * **Wheel** : Digital and Analog
 * **Space** : HSV, HSL, HCY and ARD
 * **Analyse** : True
