@@ -8,7 +8,7 @@ Panel Mask is a Mixer panel. Created to be a dynamic and mutable color mixing su
 
 # Interaction
 
-* **GRID** : Grid mixer section
+* **MASK** : Mask mixer section
     * **LMB** : Select dot color
     * **[PRESSURE] LMB** : Zoom panel with pressure scaling
     * **SHIFT + LMB** : Zoom panel at maximum size
@@ -18,6 +18,8 @@ Panel Mask is a Mixer panel. Created to be a dynamic and mutable color mixing su
     * **Pin Color** : Pin color of layer
 
 # Context Menu
+
+Right click on the Mask mixer section to access the following menu options.
 
 * **Maps** : Select Mask set
     * **SPHERE** : Default sphere mask set
