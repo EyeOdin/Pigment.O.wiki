@@ -22,6 +22,8 @@ Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 
 # Context Menu
 
+Right click on the Grid mixer section to access the following menu options.
+
 * **Interpolation** : Mixer color space
     * **RGB** : RGB interpolation
     * **CMYK** : CMYK interpolation
