@@ -32,6 +32,8 @@ Panel Gamut is a Selector panel. Switchable Gamut Mask with the context menu.
 
 # Context Menu
 
+Right click anywhere to access the following menu options.
+
 * **None** : No Gamut mask Polygon
 * **Triangle** : 1 Polygon with 3 Nodes
 * **Square** : 1 Polygon with 4 Nodes
