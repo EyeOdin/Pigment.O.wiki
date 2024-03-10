@@ -15,13 +15,15 @@ Panel Sample is a Channel panel. Samples displays the channels of a image in any
 
 # Context Menu
 
+Right click on the Preview section to access the following menu options.
+
 * **Space** : Color space for generation
     * **A** : Alpha
     * **RGB** : Red, Green and Blue
     * **CMY** : Cyan, Magenta and Yellow
     * **CMYK** : Cyan, Magenta, Yellow and Key
     * **RYB** : Red, Yellow and Blue
-    * **YUV** : Luma, U and V
+    * **YUV** : Luma, U ( blue difference ) and V ( red difference )
     * **HSV** : Hue, Saturation and Value
     * **HSL** : Hue, Saturation and Lightness
     * **HCY** : Hue, Chroma and Luma
