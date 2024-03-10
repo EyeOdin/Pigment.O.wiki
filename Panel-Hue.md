@@ -28,6 +28,8 @@ Panel Square is a Selector panel. Switchable Shape with the context menu.
 
 # Context Menu
 
+Right click on the Hue ring to access the following menu options.
+
 * **None** : Toggle shape None
 * **Triangle** : Toggle shape Triangle
 * **Square** : Toggle shape Square
