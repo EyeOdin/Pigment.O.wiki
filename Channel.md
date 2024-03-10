@@ -24,6 +24,7 @@ Locks are modifiers to the basic behavior of channels. They can be activated by 
     * **Light Color** : Color of light temperature
 
 # Color Spaces
+
 * A
 * RGB
 * CMY
