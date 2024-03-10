@@ -17,8 +17,8 @@ Quick access options.
     * **Mask** : Mix color with masks
     * **Sample** : Channels of a image in a color space
 * **Wheel** : Color wheel options
-    * **Type** : Spacing of colors ( Digital and Analog )
-    * **Color Space** : Wheel color space and their sub panels
+    * **Type** : Spacing of Hue ( Digital and Analog )
+    * **Color Space** : Color space of the wheel and sub panels
 * **Analyse** : Toggle Analyse display
 
 # Mixers
