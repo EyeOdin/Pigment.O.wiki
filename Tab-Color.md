@@ -7,10 +7,10 @@ Color options.
 # Space
 
 * **Channel** : Channel options
-    * **Label** : Toggle display channel
+    * **Label** : Toggle display channel ( lock display )
     * **Value** : Channel maximum range
     * **Reset** : Reset channel maximum range with document
-* **Kelvin** : Toggle display of kelvin channel
+* **Kelvin** : Toggle display of kelvin channel ( lock display )
 * **Selection** : Toggle display of selection channel
     * **Space** : Selection color space
 * **HEX** : Toggle active color hex code
@@ -27,10 +27,10 @@ Color options.
 
 * **Name** : Color name
 * **Closest** : Select closest color with a name
-* **Kelvin** : Kelvin class
+* **Kelvin** : Kelvin class considering Kelvin channel
 
 # Shortcut
 
 * **Keys** : Shortcut Keys
-    * **Channel** : Key Channel
-    * **Factor** : Factor value
+    * **Channel** : Key color space Channel 
+    * **Factor** : Difference Factor value
