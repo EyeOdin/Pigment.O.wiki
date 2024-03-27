@@ -8,7 +8,11 @@ Pigment.O is a color picker and color managment tool. The color agnostic core al
 
 After installation the docker will present itself in HSV color space.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_interface.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_interface_1.png)
+
+And then the interface will be adjustable though the settings header.
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_interface_2.png)
 
 * **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Header)** : Color display ( Foreground and Background )
 * **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Harmony)** : Harmony swatch
@@ -31,7 +35,7 @@ After installation the docker will present itself in HSV color space.
     * **WRITE** : Read=False and Write=True
     * **READ** : Read=True and Write=False ( for Krita troubleshooting with **Log Viewer** prints )
     * **OFF** : Read=False and Write=False
-* **Icons** : Various operations
+* **Options** : Various operations
     * **Fill Pixel** : Fill pixels with active color
     * **Color Selection** : Select with the given color range
     * **Document Analyse** : Analyse the document color data
