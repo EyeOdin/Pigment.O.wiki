@@ -6,14 +6,14 @@ Channels for color spaces and precise editing.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_channels_active.png)
 
-# Interaction
+# Slider Interaction
 
 * **LMB** : Click Left Mouse Button to select a value
 * **CTRL + LMB** : Snap to nearby division point
 * **ALT + LMB + Drag** : Select amount of division points
 * **ALT + LMB x2** : Reset amount of division points
 
-# Locks
+# Slider Locks
 
 Locks are modifiers to the basic behavior of channels and they can be activated by clicking the labels or through actions.
 
