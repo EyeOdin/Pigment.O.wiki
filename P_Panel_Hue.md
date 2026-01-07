@@ -1,17 +1,28 @@
 # Panel Square
 
 Panel Square is a Selector panel. Switchable Shape with the context menu. 
-.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_none.png)
+# Color Spaces
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_triangle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsv.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_square.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsl.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hue_diamond.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hcy.png)
 
-# Interaction
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_ard.png)
+
+# Geometric Shapes
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_none.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_triangle.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsv.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_diamond.png)
+
+# Panel Interaction
 
 * **WHEEL** : Hue circle section
     * **LMB** : Select hue
@@ -28,7 +39,7 @@ Panel Square is a Selector panel. Switchable Shape with the context menu.
 
 # Context Menu
 
-Right click on the Hue ring to access the following menu options.
+Right click inside the Hue ring to access the following menu options.
 
 * **None** : Toggle shape None
 * **Triangle** : Toggle shape Triangle
