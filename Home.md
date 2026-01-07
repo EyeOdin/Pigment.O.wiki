@@ -44,7 +44,7 @@ And then the interface will be adjustable though the settings.
     * **OFF** : Read=False and Write=False
 * **Options** : Various operations
     * **Fill Pixel** : Fill pixels with active color
-    * **Sample Screen** : Pick colors from the screen ( Canvas with Color correction )
+    * **Sample Screen** : Pick colors from the screen
 * **Label** : Display edit information
 * **Code** : Display numbers
     * **Hex Code** : Hex-code ( #hex6, #hex3, COLOR_SPACE( NUM1, NUM2, NUM3 ) )
@@ -81,7 +81,7 @@ And then the interface will be adjustable though the settings.
 * **Split Method** : Split method
     * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/S_Channel)** : Split colors with color space channels
     * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/S_Range)** : Split colors with a custom color volume
-* **Run** : Run script for the active document
+* **Run** : Generate maps for the active document
 * **Insert** : Insert local selection to the active document
 * **Settings** : Opens the settings dialog
 
