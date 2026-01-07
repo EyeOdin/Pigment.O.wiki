@@ -2,9 +2,9 @@
 
 Panel Luma is a Selector panel. The middle cross represents the neutral gray point. The hexagon is the edge of primary and secondary colors in HSV.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_luma.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_luma.png)
 
-# Interaction
+# Panel Interaction
 
 * **LMB** : Select color
 * **[PRESSURE] LMB** : Zoom panel with pressure scaling
