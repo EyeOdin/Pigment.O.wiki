@@ -2,27 +2,28 @@
 
 Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_dot_none.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_dot_none.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_dot_edit.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_dot_edit.png)
 
-# Interaction
+# Panel Interaction
 
-* **GRID** : Grid mixer section
-    * **LMB** : Select dot color
-    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
-    * **SHIFT + LMB** : Zoom panel at maximum size
-    * **RMB** : Context menu
-* **EDIT** : Edit mixer section
-    * **Pin 1** : Pin color 1
-    * **Pin 2** : Pin color 2
-    * **Swap** : Swap colors 12 with 34
-    * **Pin 3** : Pin color 3
-    * **Pin 4** : Pin color 4
+* **LMB** : Select dot color
+* **[PRESSURE] LMB** : Zoom panel with pressure scaling
+* **SHIFT + LMB** : Zoom panel at maximum size
+* **RMB** : Context menu
+
+# Edit Interaction
+
+* **Pin 1** : Pin color 1
+* **Pin 2** : Pin color 2
+* **Swap** : Swap colors 12 with 34
+* **Pin 3** : Pin color 3
+* **Pin 4** : Pin color 4
 
 # Context Menu
 
-Right click on the Grid mixer section to access the following menu options.
+Right click on the Panel section to access the following menu options.
 
 * **Interpolation** : Mixer color space
     * **RGB** : RGB interpolation
@@ -47,11 +48,11 @@ Right click on the Grid mixer section to access the following menu options.
 * **Edit** : Toggle edit mixer
 * **Zorn Palette** : Reset palette to the Anders Zorn skin palette
 
-# Pin Color
+# Pin Interaction
 
 * **LMB + Drag_UP** : Pin color Apply
 * **LMB + Drag_Down** : Pin color Save
-* **RMB** : Pin color options
+* **RMB** : Pin color menu
     * **APPLY** : Apply color as active color
     * **SAVE** : Save color from active color
     * **CLEAN** : Clean color to None
