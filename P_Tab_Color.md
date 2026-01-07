@@ -1,35 +1,33 @@
-# Tab Option
+# Tab Color
 
-Quick access options.
+Color options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_option.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_color.png)
 
-# Wheel Type
+# Space
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_none.png)
+* **Channel** : Channel options
+    * **Label** : Toggle display channel ( lock display )
+    * **Value** : Channel maximum range ( 0 to value )
+    * **Reset** : Reset channel maximum range with the active documents range
+* **Kelvin** : Toggle display of Color temperature channel ( lock display )
+* **HEX** : Toggle active color hex code
+* **ΣSUM** : Toggle active color CMYK sum
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_analog.png)
+# Format
 
-# Panels
+* **Display Labels** : Display channel labels
+* **Display Values** : Display channel values
+* **Render HUE Shine** : Render Hue channels with maximum saturation
 
-* **Mode** : Panel options
-    * **Display : Fill** : Display a single block of color
-    * **Selector : Square** : Select color in a Square
-    * **Selector : Hue** : Select color with a Hue wheel and a geometric Shape
-    * **Selector : Gamut** : Select color with a Hue surface and a Gamut mask
-    * **Selector : Hexagon** : Select color in a Hexagon ( RGB )
-    * **Selector : Luma** : Select color in YUV space
-    * **Mixer : Dot** : Mix colors with a matrix
-    * **Mixer : Mask** : Mix colors with custom masks
-* **Wheel** : Color wheel options
-    * **Type** : Spacing of Hue ( Digital and Analog )
-    * **Color Space** : Color space of the wheel and sub panels ( when possible )
-* **Analyse** : Analyse options
-    * **Document** : Analyse current active document
-    * **Display** : Toggle the display of the analysis
+# Reference
 
-# Mixers
+* **Name** : Color name
+* **Closest** : Select closest color in space with a name
+* **Kelvin** : Color temperature class considering Kelvin channel ( neutral is 6500K )
 
-* **Mode** : Mixer options
-    * **Mixer Space** : Interpolation color space
-    * **Mixer Count** : Total count of linear mixers requested
+# Shortcut
+
+* **Keys** : Shortcut Keys
+    * **Channel** : Color space slider associated with the Key
+    * **Factor** : Factor value given to Positive or Negative Values
