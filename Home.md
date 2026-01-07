@@ -109,28 +109,29 @@ pyid = "pykrita_pigment_o_picker_docker"
 dockers = Krita.instance().dockers()
 for d in dockers:
     if d.objectName() == pyid:
-        pigment_o = d
+        pigment_o_picker = d
         break
 ```
 
 API Commands
 ```python
-kac = pigment_o.API_Request_FG( self )
-kbc = pigment_o.API_Request_BG( self )
-wheel = pigment_o.API_Request_Wheel_Space( self )
-name = pigment_o.API_Color_Name( self, hex6 )
-convert = pigment_o.API_Convert_Color( self, mode, var_1, var_2, var_3, var_4, color )
-cor = pigment_o.API_Input_Kelvin( self, kelvin )
-cor = pigment_o.API_Input_Preview( self, mode, var_1, var_2, var_3, var_4 )
-cor = pigment_o.API_Input_Apply( self, mode, var_1, var_2, var_3, var_4 )
-report = pigment_o.API_Image_Analyse( self, qimage )
+kac         = pigment_o_picker.API_Request_FG( self )
+kbc         = pigment_o_picker.API_Request_BG( self )
+wheel       = pigment_o_picker.API_Request_Wheel_Space( self )
+name        = pigment_o_picker.API_Color_Name( self, hex6 )
+convert     = pigment_o_picker.API_Convert_Color( self, mode, var_1, var_2, var_3, var_4, color )
+interpolate = pigment_o_picker.API_Color_Interpolate( self, mode, color_a, color_b, var_f )
+cor         = pigment_o_picker.API_Input_Kelvin( self, kelvin )
+cor         = pigment_o_picker.API_Input_Preview( self, mode, var_1, var_2, var_3, var_4 )
+cor         = pigment_o_picker.API_Input_Apply( self, mode, var_1, var_2, var_3, var_4 )
+report      = pigment_o_picker.API_Image_Analyse( self, qimage )
 ```
 
 Input annotation
 ```
 string     : hex6   : "#123456"
 string     : mode   : "AAA", "RGB", "CMY", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH"
-float      : var_n  : range of 0 - 1
+float      : var    : float with range of 0 - 1
 dictionary : color  : Pigment.O color object ( can be requested )
 QImage     : qimage : PyQt QImage object
 ```
