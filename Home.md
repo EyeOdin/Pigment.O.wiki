@@ -99,7 +99,7 @@ And then the interface will be adjustable though the settings.
 
 # API - Aplication Programming Interface
 
-Pigment.O allows other plugins/scripts to make requests for color math transformations or apply colors into Krita using their color management process.
+Pigment.O Picker allows other plugins/scripts to make requests for color math transformations or apply colors into Krita using their color management process.
 
 Import Pigment.O Picker
 ```python
