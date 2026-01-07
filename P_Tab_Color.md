@@ -1,36 +1,35 @@
-# Tab Color
+# Tab Option
 
-Color options.
+Quick access options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_tab_color.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_option.png)
 
-# Space
+# Wheel Type
 
-* **Channel** : Channel options
-    * **Label** : Toggle display channel ( lock display )
-    * **Value** : Channel maximum range
-    * **Reset** : Reset channel maximum range with document
-* **Kelvin** : Toggle display of kelvin channel ( lock display )
-* **Selection** : Toggle display of selection channel
-    * **Space** : Selection color space
-* **HEX** : Toggle active color hex code
-* **ΣSUM** : Toggle active color CMYK sum
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_none.png)
 
-# Format
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_analog.png)
 
-* **Display Labels** : Display channel labels
-* **Display Values** : Display channel values
-* **Render HUE Shine** : Render Hue channels with maximum saturation
-* **HEX Copy Paste** : Enable hover Copy and Paste
+# Panels
 
-# Reference
+* **Mode** : Panel options
+    * **Display : Fill** : Display a single block of color
+    * **Selector : Square** : Select color in a Square
+    * **Selector : Hue** : Select color with a Hue wheel and a geometric Shape
+    * **Selector : Gamut** : Select color with a Hue surface and a Gamut mask
+    * **Selector : Hexagon** : Select color in a Hexagon ( RGB )
+    * **Selector : Luma** : Select color in YUV space
+    * **Mixer : Dot** : Mix colors with a matrix
+    * **Mixer : Mask** : Mix colors with custom masks
+* **Wheel** : Color wheel options
+    * **Type** : Spacing of Hue ( Digital and Analog )
+    * **Color Space** : Color space of the wheel and sub panels ( when possible )
+* **Analyse** : Analyse options
+    * **Document** : Analyse current active document
+    * **Display** : Toggle the display of the analysis
 
-* **Name** : Color name
-* **Closest** : Select closest color with a name
-* **Kelvin** : Kelvin class considering Kelvin channel
+# Mixers
 
-# Shortcut
-
-* **Keys** : Shortcut Keys
-    * **Channel** : Key color space Channel 
-    * **Factor** : Difference Factor value
+* **Mode** : Mixer options
+    * **Mixer Space** : Interpolation color space
+    * **Mixer Count** : Total count of linear mixers requested
