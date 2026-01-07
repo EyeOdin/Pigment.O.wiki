@@ -1,14 +1,14 @@
 # History
 
-History will keep record of all selected colors by Krita. Each color will have an item block. Colors selected within Pigmento will only be added to History after the cursor leaves the docker area.
+History will keep record of all selected colors by Krita. Each color will have an item block. Colors selected within Pigment.O will only be added to History after the cursor leaves the docker area.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_history.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_history.png)
 
 # Interaction
 
 * **LMB** : Select a color to apply to Krita
 * **RMB** : Context menu
-* **MMB + Wheel** : Scroll through the history list
+* **Wheel** : Scroll through the history list
 
 # Context Menu
 
