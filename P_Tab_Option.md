@@ -2,27 +2,34 @@
 
 Quick access options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_tab_option.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_option.png)
+
+# Wheel Type
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_none.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_analog.png)
 
 # Panels
 
 * **Mode** : Panel options
-    * **Fill** : Display a single block of color
-    * **Square** : Select color in a Square
-    * **Hue** : Select color with a Hue wheel
-    * **Gamut** : Select color with a Gamut mask
-    * **Hexagon** : Select color in a Hexagon
-    * **Luma** : Select color in YUV space
-    * **Dot** : Mix color with linear interpolation
-    * **Mask** : Mix color with masks
-    * **Sample** : Channels of a image in a color space
+    * **Display : Fill** : Display a single block of color
+    * **Selector : Square** : Select color in a Square
+    * **Selector : Hue** : Select color with a Hue wheel and a geometric Shape
+    * **Selector : Gamut** : Select color with a Hue surface and a Gamut mask
+    * **Selector : Hexagon** : Select color in a Hexagon ( RGB )
+    * **Selector : Luma** : Select color in YUV space
+    * **Mixer : Dot** : Mix colors with a matrix
+    * **Mixer : Mask** : Mix colors with custom masks
 * **Wheel** : Color wheel options
     * **Type** : Spacing of Hue ( Digital and Analog )
-    * **Color Space** : Color space of the wheel and sub panels
-* **Analyse** : Toggle Analyse display
+    * **Color Space** : Color space of the wheel and sub panels ( when possible )
+* **Analyse** : Analyse options
+    * **Document** : Analyse current active document
+    * **Display** : Toggle the display of the analysis
 
 # Mixers
 
 * **Mode** : Mixer options
-    * **Color Space** : Interpolation color space
-    * **Slider** : Slider count
+    * **Mixer Space** : Interpolation color space
+    * **Mixer Count** : Total count of linear mixers requested
