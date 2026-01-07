@@ -1,20 +1,30 @@
 # Panel Gamut
 
-Panel Gamut is a Selector panel. Switchable Gamut Mask with the context menu. 
+Panel Gamut is a Selector panel. Gamut Mask can be changed with the context menu.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_hsv.png)
+# Color Spaces
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_triangle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hsv.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_square.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hsl.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_circle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hcy.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_2circle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_ard.png)
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_gamut_3pie.png)
+# Gamut Masks
 
-# Interaction
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_triangle.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_square.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_circle.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_2circle.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_3pie.png)
+
+# Panel Interaction
 
 * **WHEEL** : Hue circle section
     * **LMB** : Select hue
@@ -40,7 +50,7 @@ Right click anywhere to access the following menu options.
 * **Circle** : 1 Polygon with 4 Nodes
 * **2 Circle** : 2 Polygon with 8 Nodes
 * **3 Pie** : 3 Polygon with 6 Nodes
-* **Reset** : Reset the active Mask
+* **Reset** : Reset the active Gamut Mask
 
 # Variations
 
