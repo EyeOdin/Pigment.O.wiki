@@ -2,9 +2,9 @@
 
 Panel Hexagon is a Selector panel. Representation of a RGB cube slice.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_panel_hexagon.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hexagon.png)
 
-# Interaction
+# Panel Interaction
 
 * **LMB** : Select color
 * **[PRESSURE] LMB** : Zoom panel with pressure scaling
