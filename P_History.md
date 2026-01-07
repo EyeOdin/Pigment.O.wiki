@@ -4,7 +4,7 @@ History will keep record of all selected colors by Krita. Each color will have a
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_history.png)
 
-# Interaction
+# List Interaction
 
 * **LMB** : Select a color to apply to Krita
 * **RMB** : Context menu
