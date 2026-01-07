@@ -1,10 +1,14 @@
 # Pin
 
-Pin is a palette of colors. This palette allows actions to call a given color saved into it. When the active color matches the pin it will be highlighted. Panels will also display Pin colors and allow direct editing to the Pin.
+Pin is a small palette of colors. When the active color matches the pin it will be highlighted on top. Panels will also display Pin colors and allow direct editing to the Pin. Each Pin has associated an action to call the color saved, meanning a shortcut can be used to call a color.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/po_pin.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_none.png)
 
-# Interaction
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_hue.png)
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_gamut.png)
+
+# Pin Interaction
 
 * **LMB + Drag_UP** : Pin color Apply
 * **LMB + Drag_Down** : Pin color Save
@@ -13,7 +17,7 @@ Pin is a palette of colors. This palette allows actions to call a given color sa
 
 # Context Menu
 
-Right click on the empty square to access the following menu options.
+Right click on the square to access the following menu options.
 
 * **APPLY** : Apply color as active color
 * **SAVE** : Save color from active color
