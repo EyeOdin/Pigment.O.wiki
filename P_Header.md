@@ -4,7 +4,7 @@ Header is the constant display of the active color. Hovering the header will dis
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_header.png)
 
-# Interaction
+# Display Interaction
 
 * **RMB** : Context menu
 
