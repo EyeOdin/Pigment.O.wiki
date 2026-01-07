@@ -6,8 +6,8 @@ System options.
 
 # Color Space
 
-* **Luminosity** : Screen display system ( default = "ITU-R BT.709" )
-* **XYZ-RGB** : XYZ to RGB transform options ( default = "sRGB (D65)" )
+* **Luminosity** : Screen display system ( default "ITU-R BT.709" )
+* **XYZ-RGB** : XYZ to RGB transform options ( default "sRGB (D65)" )
 
 # Performance
 
