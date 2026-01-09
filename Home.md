@@ -8,7 +8,7 @@ Pigment.O also has a valid API if other plugins to use.
 
 <br/>
 
-# Interface
+# Interface Start
 
 After installation the docker will present itself with Square in HSV for the Picker and Channels in RGB for the Sampler.
 
