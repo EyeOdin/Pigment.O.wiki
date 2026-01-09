@@ -10,6 +10,10 @@ Quick access options.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_analog.png)
 
+# Color Analyse
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_analyze.png)
+
 # Panels
 
 * **Mode** : Panel options
