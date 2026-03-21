@@ -2,7 +2,7 @@
 
 Mixers are sliders that mix colors from a Pin color to another Pin color. The first slider is the "Pole" mixer while all other sliders are "Linear" mixers. All mixing channels respect the mixing color space mode selected.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_mixer.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_mixer.png)
 
 # Pole Mixer
 
@@ -14,17 +14,19 @@ Linear Mixers generate a simple gradient from one Pin color on the left to anoth
 
 # Slider Interaction
 
-* **LMB** : Select mix value
-* **CTRL + LMB** : Snap to nearby division point
-* **ALT + LMB + Drag** : Select amount of division points
-* **ALT + LMB x2** : Reset amount of division points
+* **LMB** : Select a value
+* **SHIFT + LMB** : Set value to half
+* **CTRL + LMB** : Snap to nearby mark
+* **ALT + LMB + Drag** : Select amount of marks
+* **ALT + LMB x2** : Reset amount of marks
+* **RMB** : Toggle auto snap to marks
 
 # Pin Interaction
 
-* **LMB + Drag_UP** : Pin color Apply
-* **LMB + Drag_Down** : Pin color Save
-* **RMB** : Pin color options
-    * **APPLY** : Apply color as active color
-    * **SAVE** : Save color from active color
-    * **CLEAN** : Clean color to None
-* **SHIFT + CTRL + ALT + LMB** : Clean color to None
+* **LMB + Drag_UP** : Apply pin color to Krita
+* **LMB + Drag_Down** : Save active color to pin
+* **RMB** : Pin menu
+    * **APPLY** : Apply pin color to Krita
+    * **SAVE** : Save active color to pin
+    * **CLEAN** : Clean pin color
+* **SHIFT + CTRL + ALT + LMB** : Clean pin color
