@@ -4,6 +4,7 @@ Channels for color spaces and precise editing.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_display.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_mark.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_lock.png)
 
 # Slider Interaction
 
@@ -17,9 +18,6 @@ Channels for color spaces and precise editing.
 # Slider Locks
 
 Locks are modifiers to the basic behavior of channels and they can be activated by clicking the labels or through actions.
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_lock.png)
-
 * **Lock CMYK** : Maintains the value of Key constant ( no KEY compensation )
 
 # Color Spaces
