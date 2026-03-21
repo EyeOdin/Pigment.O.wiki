@@ -1,137 +1,157 @@
 # Introduction
 
-Pigment.O Picker is a color picker and color managment tool. The color agnostic core allows compatibility between various color spaces regadless of the guiding color space and depth of the active document. This level of color abstraction allows for independant scalability.
+Pigment.O Picker is a color picker and color managment tool. The engine is color agnostic which allows compatibility between various color spaces regadless of the guiding color space and bit depth of the active document. This level of color abstraction allows for independant scalability.
 
-Pigment.O Sampler can create Masks by sampling colors from the active Document, considering the current selection and transparency context.
+Pigment.O Sampler can create Masks by sampling colors from the active Document and takes into consideration the selection and transparency context.
 
-Pigment.O also has a valid API if other plugins to use.
+Pigment.O has a valid API for other plugins to use.
 
+<br/>
+<br/>
 <br/>
 
 # Interface Installed
 
-After installation the docker will present itself with Square in HSV for the Picker and Channels in RGB for the Sampler.
+After installation the dockers will present them selves:
+- Picker with Panel Square in HSV.
+- Sampler with Channels in SRGB.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_interface_1.png)
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pos_interface_1.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_interface_1.png)
 
-And then the interface will be adjustable though the settings.
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_interface_1.png)
+
+<br/>
+<br/>
 
 # Picker Interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_interface_2.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_menu.png)
 
-* **[Header](https://github.com/EyeOdin/Pigment.O/wiki/P_Header)** : Color display ( Foreground and Background )
-* **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/P_Harmony)** : Harmony swatches ( Monochromatic, Complementary, Analagous, Triadic, Tetradic )
+* **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Header)** : Color display ( Foreground, Background and Context Menu )
+* **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Harmony)** : Harmony swatches ( Monochromatic, Complementary, Analagous, Triadic, Tetradic )
 * **Panel** : Graphical interface ( Display, Selector, Mixer )
-    * **[Display : Fill](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Fill)**
-    * **[Selector : Square](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Square)**
-    * **[Selector : Hue](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Hue)**
-    * **[Selector : Gamut](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Gamut)**
-    * **[Selector : Hexagon](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Hexagon)**
-    * **[Selector : Luma](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Luma)**
-    * **[Selector : Dot](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Dot)**
-    * **[Mixer : Mask](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Mask)**
-    * **[Mixer : Sample](https://github.com/EyeOdin/Pigment.O/wiki/P_Panel_Sample)**
-* **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/P_Channel)** : Linear interpolation ( Color Spaces, Kelvin, HEX, ΣSUM )
-* **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/P_Mixer)** : Linear interpolation ( Pole, Linear )
-* **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/P_Pin)** : Pin colors
-* **[History](https://github.com/EyeOdin/Pigment.O/wiki/P_History)** : History of colors selected
+    * **[Display : Fill](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Fill)**
+    * **[Selector : Square](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Square)**
+    * **[Selector : Hue](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Hue)**
+    * **[Selector : Gamut](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Gamut)**
+    * **[Selector : Hexagon](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Hexagon)**
+    * **[Selector : Luma](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Luma)**
+    * **[Selector : Dot](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Dot)**
+    * **[Mixer : Mask](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Mask)**
+* **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Channel)** : Color space sliders ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
+* **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Mixer)** : Linear interpolation between custom colors ( Kelvin, Pole, Linear )
+* **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Pin)** : Pin colors ( 11 slots )
+* **[History](https://github.com/EyeOdin/Pigment.O/wiki/Picker_History)** : History of colors selected
 * **Mode** : Update cycle mode
-    * **ON** : Read=True and Write=True
-    * **WRITE** : Read=False and Write=True
+    * **ON** : Read=True and Write=True ( Default state )
+    * **WRITE** : Read=False and Write=True ( for when Picker is too heavy )
     * **READ** : Read=True and Write=False ( for Krita troubleshooting with the **Log Viewer** docker )
-    * **OFF** : Read=False and Write=False
-* **Options** : Various operations
-    * **Fill Pixel** : Fill pixels with active color
-    * **Sample Screen** : Pick colors from the screen
+    * **OFF** : Read=False and Write=False ( for when something goes wrong )
+* **Options** : Various operations with icons
+    * **Fill Pixel** : Fill layer pixels with active color
+    * **Sample Screen** : Pick a color from anywhere in the screen
 * **Label** : Display edit information
 * **Code** : Display numbers
-    * **Hex Code** : Hex-code ( #hex6, #hex3, COLOR_SPACE( NUM1, NUM2, NUM3 ) )
-    * **ΣSUM** : CMYK sum ( display only )
+    * **Hex Code** : Active color Hex-code ( input and output )
+        * hex6 - #RRGGBB
+        * hex3 - #RGB
+        * color_values - SRG( 255, 0, 0 )
+        * color_name - "red", "green" or "blue"
+    * **ΣSUM** : Active code CMYK Sum value ( output only )
 * **Settings** : Opens the settings dialog
-
-<br/>
 
 # Picker Settings
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_option.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_interface.png)
 
-* **Header** : Toggle interface options for customization
-    * **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/P_Harmony)** : Toggle Harmony
-    * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/P_Channel)** : Toggle Channel
-    * **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/P_Mixer)** : Toggle Mixer
-    * **[Pin](https://github.com/EyeOdin/Pigment.O/wiki/P_Pin)** : Toggle Pin
-    * **[History](https://github.com/EyeOdin/Pigment.O/wiki/P_History)** : Toggle History
-* **[Tab Option](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_Option)** : General options
-* **[Tab Color](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_Color)** : Color options
-* **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/P_Tab_System)** : System options
+* **Header** : Toggle interface display ( Harmony, Channel, Mixer, Pin, History )
+* **[Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface)** : Interface options
+* **[Tab Color](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Color)** : Color options
+* **[Tab Extra](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Extra)** : Extra options
+* **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_System)** : System options
 * **[Manual](https://github.com/EyeOdin/Pigment.O/wiki)** : Link to the manual
 * **[License](https://github.com/EyeOdin/Pigment.O/blob/master/LICENSE)** : Link to the license
 
 <br/>
+<br/>
 
 # Sampler Interface
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pos_interface_2.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_menu.png)
 
-* **Panel** : Graphical interface
+* **Panel** : Graphical interface ( Display )
 * **Selection** : Channel selection ( Channel, Range )
-* **Color Space** : Color space
-* **Split Method** : Split method
-    * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/S_Channel)** : Split colors with color space channels
-    * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/S_Range)** : Split colors with a custom color volume
-* **Run** : Generate maps for the active document
-* **Insert** : Insert local selection to the active document
+* **Color Space** : Color space ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
+* **Split Method** : Color split method
+    * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/S_Channel)** : Split colors by color space
+    * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/S_Range)** : Split colors by color range
+* **Mask Generate** : Generate maps for the active document
+* **Mask Insert** : Insert local selection mask into the active document
 * **Settings** : Opens the settings dialog
-
-<br/>
 
 # Sampler Settings
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pos_settings.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_settings_system.png)
 
 * **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/S_Tab_System)** : System options
 * **[Manual](https://github.com/EyeOdin/Pigment.O/wiki)** : Link to the manual
 * **[License](https://github.com/EyeOdin/Pigment.O/blob/master/LICENSE)** : Link to the license
 
 <br/>
+<br/>
 
 # API - Aplication Programming Interface
 
-Pigment.O Picker allows other plugins/scripts to make requests for color math transformations or apply colors into Krita using their color management process.
+Pigment.O Picker and Sampler allows other plugins/scripts to make requests for color math transformations or apply colors into Krita using their color management process and process other operations.
 
-Import Pigment.O Picker
+Import Pigment.O
 ```python
 import krita
-
-pyid = "pykrita_pigment_o_picker_docker"
-dockers = Krita.instance().dockers()
-for d in dockers:
-    if d.objectName() == pyid:
-        pigment_o_picker = d
-        break
+pyid_picker = "pykrita_pigment_o_picker_docker"
+pyid_sampler = "pykrita_pigment_o_sampler_docker"
+docker_list = Krita.instance().dockers()
+for docker in docker_list:
+    try: if docker.objectName() == pyid_picker: pigment_o_picker = docker; break
+    except:pass
+for docker in docker_list:
+    try: if docker.objectName() == pyid_sampler: pigment_o_sampler = docker; break
+    except:pass
 ```
 
-API Commands
+Picker API Commands
 ```python
 kac         = pigment_o_picker.API_Request_FG( self )
 kbc         = pigment_o_picker.API_Request_BG( self )
 wheel       = pigment_o_picker.API_Request_Wheel_Space( self )
+
 name        = pigment_o_picker.API_Color_Name( self, hex6 )
-convert     = pigment_o_picker.API_Convert_Color( self, mode, var_1, var_2, var_3, var_4, color )
-interpolate = pigment_o_picker.API_Color_Interpolate( self, mode, color_a, color_b, var_f )
-cor         = pigment_o_picker.API_Input_Kelvin( self, kelvin )
-cor         = pigment_o_picker.API_Input_Preview( self, mode, var_1, var_2, var_3, var_4 )
-cor         = pigment_o_picker.API_Input_Apply( self, mode, var_1, var_2, var_3, var_4 )
+convert     = pigment_o_picker.API_Color_Convert( self, mode, var_1, var_2, var_3, var_4, color_index )
+interpolate = pigment_o_picker.API_Color_Interpolate( self, mode, color_a, color_b, var_mix )
+
+color_index = pigment_o_picker.API_Input_Preview( self, mode, var_1, var_2, var_3, var_4 )
+color_index = pigment_o_picker.API_Input_Apply( self, mode, var_1, var_2, var_3, var_4 )
 report      = pigment_o_picker.API_Image_Analyse( self, qimage )
 ```
 
-Input annotation
+Picker Input Annotation
 ```
-string     : hex6   : "#123456"
-string     : mode   : "AAA", "RGB", "CMY", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH"
-float      : var    : float with range of 0 - 1
-dictionary : color  : Pigment.O color object ( can be requested )
-QImage     : qimage : PyQt QImage object
+hex6        : string     : "#RRGGBB" hexadeximal color code with 6 character in length
+mode        : string     : "GRAY", "SRGB", "LRGB", "CMYK", "RYB", "YUV", "HSV", "HSL", "HCY", "ARD", "XYZ", "XYY", "LAB", "LCH" color spaces
+var         : float      : float with range of 0 - 1
+color_index : dictionary : Pigment.O color object ( can be requested )
+qimage      : QImage     : PyQt QImage object
+```
+
+Sampler API Commands
+```python
+pigment_o_sampler.API_Display_Image( self, qpixmap )
+pigment_o_sampler.API_Input_Color_Index( self, color_index )
+pigment_o_sampler.API_LUT_to_Image( self, list_url )
+```
+
+Sampler Input Annotation
+```
+qpixmap     : QPixmap    : PyQt QPixmap object
+color_index : dictionary : Pigment.O color object ( can be requested )
+list_url    : list       : List with a sequence of url in string format
 ```
