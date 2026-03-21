@@ -1,16 +1,20 @@
 # Mixer
 
-Mixers are sliders that mix colors from a Pin color to another Pin color. The first slider is the "Pole" mixer while all other sliders are "Linear" mixers. All mixing channels respect the mixing color space mode selected.
+Mixers are sliders that mix colors from a Pin color to another Pin color. All mixing channels respect the mixing color space mode selected.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_mixer.png)
 
+# Kelvin Mixer
+
+This dynamic color mixer uses the last canvas color ( middle ) to mix with color temperature tones ( Warm, Cold ). Because it is dynamic, color picking from the canvas will reset the slider to the middle as the mix changed.
+
 # Pole Mixer
 
-Pole Mixer will generate a mix from the currently canvas picked color in the middle into the "Pole" Pin colors on the left and right side. Because it is dynamic color picking will reset the slider to the middle when the mix changes.
+This dynamic mixer uses the last canvas color ( middle ) to  mix with two custom pin colors ( Left, Right ). Because it is dynamic, color picking from the canvas will reset the slider to the middle as the mix changes.
 
 # Linear Mixer
 
-Linear Mixers generate a simple gradient from one Pin color on the left to another Pin color on the right and this behaviour is static. There can be as many "Linear" mixers are needed.
+This static mixer generates a simple gradient from two custom Pin colors ( Left, Right ).
 
 # Slider Interaction
 
@@ -30,3 +34,9 @@ Linear Mixers generate a simple gradient from one Pin color on the left to anoth
     * **SAVE** : Save active color to pin
     * **CLEAN** : Clean pin color
 * **SHIFT + CTRL + ALT + LMB** : Clean pin color
+
+# Settings
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_interface.png)
+
+* **Mode** : Color space for all mixers except Panel Mask ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
