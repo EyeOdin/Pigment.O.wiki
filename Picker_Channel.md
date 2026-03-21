@@ -24,6 +24,8 @@ Locks are modifiers to the basic behavior of channels and they can be activated 
 
 # Color Spaces
 
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_sliders_active.png)
+
 * GRAY
 * SRGB
 * LRGB
