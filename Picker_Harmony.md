@@ -18,8 +18,6 @@ Harmony is a generated color swatch that respects the color harmony rules. Harmo
 
 # Settings
 
-Settings options
-
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_interface.png)
 
 * **Harmony Rule** : Select harmony rule ( Analagous, Tetradic, Triadic, Complementary, Monochromatic )
