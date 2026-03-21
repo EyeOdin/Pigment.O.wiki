@@ -2,28 +2,32 @@
 
 Channels for color spaces and precise editing.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_channels_display.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_channels_active.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_display.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_gradient.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_mark.png)
 
 # Slider Interaction
 
-* **LMB** : Click Left Mouse Button to select a value
-* **CTRL + LMB** : Snap to nearby division point
-* **ALT + LMB + Drag** : Select amount of division points
-* **ALT + LMB x2** : Reset amount of division points
+* **LMB** : Select a value
+* **SHIFT + LMB** : Set value to half
+* **CTRL + LMB** : Snap to nearby mark
+* **ALT + LMB + Drag** : Select amount of marks
+* **ALT + LMB x2** : Reset amount of marks
+* **RMB** : Toggle auto snap to marks
 
 # Slider Locks
 
 Locks are modifiers to the basic behavior of channels and they can be activated by clicking the labels or through actions.
 
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_lock.png)
+
 * **Lock CMYK** : Maintains the value of Key constant ( no KEY compensation )
 
 # Color Spaces
 
-* A
-* RGB
-* CMY
+* GRAY
+* SRGB
+* LRGB
 * CMYK
 * RYB
 * YUV
@@ -35,6 +39,3 @@ Locks are modifiers to the basic behavior of channels and they can be activated 
 * XYY
 * LAB
 * LCH
-* Kelvin
-* Hex
-* ΣSum ( CMYK )
