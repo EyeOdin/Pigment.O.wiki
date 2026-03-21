@@ -9,12 +9,7 @@ Header is the constant display of the active color. Hovering the header will dis
 # Display Interaction
 
 * **RMB** : Context menu
-
-# Context Menu
-
-Right click on the Header to access the following menu options.
-
-* **FG-BG Swap** : Swap the foreground and background colors
-* **Show FG/BG** : Show foreground or background color as the active color
-* **Random** : Select a random color
-* **Complementary** : Considering the wheel mode and wheel space it calculates the complementary color
+    * **FG-BG Swap** : Swap the foreground and background colors
+    * **Show FG/BG** : Show foreground or background color as the active color
+    * **Random** : Select a random color
+    * **Complementary** : Considering the wheel mode and wheel space it calculates the complementary color
