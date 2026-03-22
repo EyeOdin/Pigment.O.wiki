@@ -2,32 +2,26 @@
 
 Color options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_settings_color.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_color.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_sliders_active.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_channels_lock.png)
 
-# Space
+# Channels
 
-* **Channel** : Channel options
-    * **Label** : Toggle display channel ( lock display )
-    * **Value** : Channel maximum range ( 0 to value )
-    * **Reset** : Reset channel maximum range with the active documents range
-* **Kelvin** : Toggle display of Color temperature channel ( lock display )
-* **HEX** : Toggle active color hex code
-* **ΣSUM** : Toggle active color CMYK sum
+* **Label** : Toggle channel ( displays when locked )
+* **Value** : Channel range ( 0 to 100000 )
+* **Reset** : Reset channel range to active document
 
-# Format
+# Mixers
 
-* **Display Labels** : Display channel labels
-* **Display Values** : Display channel values
-* **Render HUE Shine** : Render Hue channels with maximum saturation
+* **Kelvin** : Mix active color with Kelvin color temperature ( neutral is 6500K )
+* **Pole** : Interpolate active color with two custom Pin colors
+* **Linear** : Interpolate two custom Pin colors
 
-# Reference
+# Display
 
-* **Name** : Color name
-* **Closest** : Select closest color in space with a name
-* **Kelvin** : Color temperature class considering Kelvin channel ( neutral is 6500K )
-
-# Shortcut
-
-* **Keys** : Shortcut Keys
-    * **Channel** : Color space slider associated with the Key
-    * **Factor** : Factor value given to Positive or Negative Values
+* **Index** : Display channel index
+* **Value** : Display channel values
+* **HUE Shine** : Render Hue channels with maximum saturation
+* **#HEX** : Toggle code Hex
+* **ΣSUM** : Toggle code Sum
