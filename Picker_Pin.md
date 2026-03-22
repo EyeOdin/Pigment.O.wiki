@@ -1,24 +1,19 @@
 # Pin
 
-Pin is a small palette of colors. When the active color matches the pin it will be highlighted on top. Panels will also display Pin colors and allow direct editing to the Pin. Each Pin has associated an action to call the color saved, meanning a shortcut can be used to call a color.
+Pin is a small palette of colors. When the active color matches the pin it will be highlighted on top. Panel Selectors will also display Pin colors and allow direct editing of Pins. Each Pin has associated an action that allows a shortcut to call the color.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_none.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_hue.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_pin_gamut.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_pin_square.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_pin_hue.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_pin_gamut.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_pin_hexagon.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_pin_luma.png)
 
 # Pin Interaction
 
-* **LMB + Drag_UP** : Pin color Apply
-* **LMB + Drag_Down** : Pin color Save
-* **RMB** : Context menu
-* **SHIFT + CTRL + ALT + LMB** : Clean color to None
-
-# Context Menu
-
-Right click on the square to access the following menu options.
-
-* **APPLY** : Apply color as active color
-* **SAVE** : Save color from active color
-* **CLEAN** : Clean color to None
+* **LMB + Drag_UP** : Apply pin color to Krita
+* **LMB + Drag_Down** : Save active color to pin
+* **RMB** : Pin menu
+    * **APPLY** : Apply pin color to Krita
+    * **SAVE** : Save active color to pin
+    * **CLEAN** : Clean pin color
+* **SHIFT + CTRL + ALT + LMB** : Clean pin color
