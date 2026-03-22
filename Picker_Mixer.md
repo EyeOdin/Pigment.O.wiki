@@ -37,4 +37,4 @@ This static mixer generates a simple gradient from two custom Pin colors ( Left,
 
 # Settings
 
-**[Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface)**
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
