@@ -1,56 +1,35 @@
 # Panel Gamut
 
-Panel Gamut is a Selector panel. Gamut Mask can be changed with the context menu.
+Panel Gamut is a Selector panel. Various Gamut Mask are available.
 
 # Color Spaces
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hsv.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hsl.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_hcy.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_ard.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_analog_hsv.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_analog_hsl.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_analog_hcy.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_analog_ard.png)
 
 # Gamut Masks
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_triangle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_square.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_circle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_2circle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_gamut_3pie.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_triangle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_square.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_hexagon.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_circle_1.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_gamut_circle_2.png)
 
 # Panel Interaction
 
 * **WHEEL** : Hue circle section
     * **LMB** : Select hue
-    * **SHIFT + LMB** : Zoom panel at maximum size
+    * **SHIFT + LMB** : Snap by 1 degree
     * **CTRL + LMB** : Snap by 5 degree
 * **GAMUT** : Gamut section
     * **LMB** : Select color
-    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
-    * **SHIFT + LMB** : Zoom panel at maximum size
-    * **CTRL + LMB** : Other axis shift
-    * **ALT + ( LMB or RMB )** : Select Pin and Node
-    * **ALT + RMB + Drag** : Edit selected Pin and Node
-    * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask Nodes
-* **RMB** : Context menu
-
-# Context Menu
-
-Right click anywhere to access the following menu options.
-
-* **None** : No Gamut mask Polygon
-* **Triangle** : 1 Polygon with 3 Nodes
-* **Square** : 1 Polygon with 4 Nodes
-* **Circle** : 1 Polygon with 4 Nodes
-* **2 Circle** : 2 Polygon with 8 Nodes
-* **3 Pie** : 3 Polygon with 6 Nodes
-* **Reset** : Reset the active Gamut Mask
+    * **SHIFT + LMB** : Select color with zoom
+    * **CTRL + LMB + Drag** : Value axis shift
+    * **ALT + ( LMB or RMB )** : Select Pin color ( includes mask pin )
+    * **ALT + RMB + Drag** : Select and edit Pin color ( includes mask pin )
+    * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask
 
 # Variations
 
@@ -58,3 +37,7 @@ Right click anywhere to access the following menu options.
 * **Wheel** : Digital and Analog
 * **Space** : HSV, HSL, HCY and ARD
 * **Analyse** : True
+
+# Settings
+
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
