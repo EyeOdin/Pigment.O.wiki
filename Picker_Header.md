@@ -1,6 +1,6 @@
 # Header
 
-Header is the constant display of the active color. Hovering the header will display the non active color on one of the sides. Left=Foreground and Right=Background respectively. The header also serves as a progress bar for some operations.
+Header is the constant display of the active color for pixel and vector layer. Hovering the header will display the non active color on one of the sides. Left=Foreground and Right=Background respectively.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_header_pixel.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_header_vector.png)
