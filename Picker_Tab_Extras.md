@@ -11,16 +11,10 @@ Extra options.
 
 # Shortcut
 
-* **Key 1 Color Space** : Key 1 color channel
-* **Key 1 Factor** : Key 1 multiplier
-* **Key 2 Color Space** : Key 2 color channel
-* **Key 2 Factor** : Key 2 multiplier
-* **Key 3 Color Space** : Key 3 color channel
-* **Key 3 Factor** : Key 3 multiplier
-* **Key 4 Color Space** : Key 4 color channel
-* **Key 4 Factor** : Key 4 multiplier
+* **Key Color Space** : Key color channel
+* **Key Factor** : Key multiplier
 
 # Reference
 
-* **Color Name** : Active color name
+* **Color Name** : Name of the active color
 * **Closest** : Select the closest color with a name
