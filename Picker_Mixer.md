@@ -37,6 +37,4 @@ This static mixer generates a simple gradient from two custom Pin colors ( Left,
 
 # Settings
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_interface.png)
-
-* **Mode** : Color space for all mixers except Panel Mask ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
+**[Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface)**
