@@ -1,6 +1,6 @@
 # Panel Gamut
 
-Panel Gamut is a Selector panel. Various Gamut Mask are available.
+Panel Gamut is a Selector panel. Various Gamut Masks are available.
 
 # Gamut Masks
 
