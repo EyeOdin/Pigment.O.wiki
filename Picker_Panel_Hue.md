@@ -1,26 +1,12 @@
 # Panel Square
 
-Panel Square is a Selector panel. Switchable Shape with the context menu. 
-
-# Color Spaces
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsv.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsl.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hcy.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_ard.png)
+Panel Square is a Selector panel. Various sub panel shapes are available. 
 
 # Geometric Shapes
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_none.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_triangle.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_square_hsv.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_hue_diamond.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_hue_triangle.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_hue_square_hsv.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_hue_diamond.png)
 
 # Panel Interaction
 
@@ -28,23 +14,16 @@ Panel Square is a Selector panel. Switchable Shape with the context menu.
     * **LMB** : Select hue
     * **SHIFT + LMB** : Snap by 1 degree
     * **CTRL + LMB** : Snap by 5 degree
-    * **RMB** : Context menu
 * **SHAPE** : Geometric Shape section
     * **LMB** : Select color
-    * **[PRESSURE] LMB** : Zoom panel with pressure scaling
-    * **SHIFT + LMB** : Zoom panel at maximum size
-    * **CTRL + LMB** : Other axis shift
-    * **ALT + ( LMB or RMB )** : Select Pin
-    * **ALT + RMB + Drag** : Edit selected Pin
+    * **SHIFT + LMB** : Select color with zoom
+    * **CTRL + LMB + Drag** : Hue axis shift
+    * **ALT + ( LMB or RMB )** : Select Pin color
+    * **ALT + RMB + Drag** : Select and edit Pin color
 
-# Context Menu
+# Settings
 
-Right click inside the Hue ring to access the following menu options.
-
-* **None** : Toggle shape None
-* **Triangle** : Toggle shape Triangle
-* **Square** : Toggle shape Square
-* **Diamond** : Toggle shape Diamond
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
 
 # Variations
 
