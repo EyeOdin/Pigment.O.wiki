@@ -8,7 +8,6 @@ Pigment.O has a valid API for other plugins to use.
 
 <br/>
 <br/>
-<br/>
 
 # Interface Installed
 
@@ -28,7 +27,7 @@ After installation the dockers will present them selves:
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_menu.png)
 
 * **[Header](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Header)** : Color display ( Foreground, Background and Context Menu )
-* **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Harmony)** : Harmony swatches ( Monochromatic, Complementary, Analagous, Triadic, Tetradic )
+* **[Harmony](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Harmony)** : Harmony swatches ( Analagous, Tetradic, Triadic, Complementary, Monochromatic )
 * **Panel** : Graphical interface ( Display, Selector, Mixer )
     * **[Display : Fill](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Fill)**
     * **[Selector : Square](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Square)**
@@ -36,7 +35,7 @@ After installation the dockers will present them selves:
     * **[Selector : Gamut](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Gamut)**
     * **[Selector : Hexagon](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Hexagon)**
     * **[Selector : Luma](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Luma)**
-    * **[Selector : Dot](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Dot)**
+    * **[Mixer : Dot](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Dot)**
     * **[Mixer : Mask](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Mask)**
 * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Channel)** : Color space sliders ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
 * **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Mixer)** : Linear interpolation between custom colors ( Kelvin, Pole, Linear )
