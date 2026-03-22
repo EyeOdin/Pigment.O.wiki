@@ -2,18 +2,18 @@
 
 System options.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pos_settings_system.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_settings_system.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_channel_tic_red.png)
 
 # Color Space
 
-* **Luminosity** : Screen display system ( default "ITU-R BT.709" )
-* **XYZ-RGB** : XYZ to RGB transform options ( default "sRGB (D65)" )
+* **Luminosity** : Screen display system ( default "Rec.709" )
+* **XYZ-RGB** : XYZ to RGB transform options ( default "sRGB (D50)" )
 
 # Maps
 
-* **Total Ink Coverage** : TIC map options
-    * **Range** : TIC range
+* **Total Ink Coverage** : Toggle "TIC" map to be calculated
     * **Invert** : Invert TIC map
-    * **Display** : Display TIC channel
+    * **Limit** : Limit TIC map ( red color is used when going over the limit )
 * **CMYK-KEY** : CMYK map options
-    * **Invert** : Invert KEY map
+    * **Invert** : Invert CMYK-KEY map
