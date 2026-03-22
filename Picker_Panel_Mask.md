@@ -1,32 +1,20 @@
 # Panel Mask
 
-Panel Mask is a Mixer panel. Created to be a dynamic and mutable color mixing surface. Custom mask maps can be added and also shared. All Pin colors are organized in a layer system ( Foreground(F), Diffuse(D), Background(B) ).
+Panel Mask is a Mixer panel. Created to be a dynamic color mixing surface. Custom mask maps can be added and also shared. All Pin colors are organized in a layer system ( Foreground(F), Diffuse(D), Background(B) ).
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_mask_none.png)
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pop_panel_mask_edit.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_mask_none.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_mask_edit.png)
 
 # Panel Interaction
 
-* **LMB** : Select dot color
-* **[PRESSURE] LMB** : Zoom panel with pressure scaling
-* **SHIFT + LMB** : Zoom panel at maximum size
-* **RMB** : Context menu
+* **LMB** : Select color
+* **SHIFT + LMB** : Select color with zoom
 
 # Edit Interaction
 
-* **Auto-Save Color** : Toggle auto-saving active color into pin color layer
+* **Auto-Save Color** : Toggle auto-saving active color into Pin color layer
 * **Pin Color** : Pin color of layer
-
-# Context Menu
-
-Right click on the Panel section to access the following menu options.
-
-* **Maps** : Select Mask set
-    * **SPHERE** : Default sphere mask set
-    * **USER** : Empty mask set. Users can edit this or use as a reference for new sets
-* **Edit** : Toggle edit mixer
-* **Reset** : Reset palette to default values of the set
+* **Reset** : Reset to default Pin color swatch
 
 # Pin Interaction
 
@@ -45,3 +33,7 @@ Right click on the Panel section to access the following menu options.
 * **Wheel** : False
 * **Space** : False
 * **Analyse** : False
+
+# Settings
+
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
