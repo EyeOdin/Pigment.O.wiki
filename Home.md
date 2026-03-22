@@ -82,8 +82,8 @@ After installation the dockers will present them selves:
 * **Selection** : Channel selection ( Channel, Range )
 * **Color Space** : Color space ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
 * **Split Method** : Color split method
-    * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/S_Channel)** : Split colors by color space
-    * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/S_Range)** : Split colors by color range
+    * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_Channel)** : Split colors by color space
+    * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_Range)** : Split colors by color range
 * **Mask Generate** : Generate maps for the active document
 * **Mask Insert** : Insert local selection mask into the active document
 * **Settings** : Opens the settings dialog
@@ -92,7 +92,7 @@ After installation the dockers will present them selves:
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_settings_system.png)
 
-* **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/S_Tab_System)** : System options
+* **[Tab System](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_Tab_System)** : System options
 * **[Manual](https://github.com/EyeOdin/Pigment.O/wiki)** : Link to the manual
 * **[License](https://github.com/EyeOdin/Pigment.O/blob/master/LICENSE)** : Link to the license
 
