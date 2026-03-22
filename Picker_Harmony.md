@@ -14,7 +14,7 @@ Harmony is a generated color swatch that respects the color harmony rules. Harmo
 
 # Range Interaction
 
-* **Shift + LMB + Drag** : Adjust the hue range ( shift prevents miss clicks )
+* **Shift + LMB + Drag** : Adjust the hue range ( prevents miss clicks )
 
 # Settings
 
