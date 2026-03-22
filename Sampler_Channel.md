@@ -1,22 +1,19 @@
 # Channel
 
-Split method set to Channel will consider the full range of a color space when creating masks.
+Split method Channel will consider the color space range.
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/pos_channel.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_channel.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_channel_tic_red.png)
 
 # Panel Interface
 
 * **RMB** : Context menu
-* **Shift + LMB** : Pan the camera
-* **Shift + RMB** : Zoom the camera
-
-# Panel Context Menu
-
-Right click on the Panel section to access the following menu options.
-
-* **Insert** : Insert mask into the active document
-* **Clean** :  Cleans all masks
+    * **Insert** : Insert mask into the active document
+    * **Clean** :  Clean sampler from previous masks
+* **Shift + LMB ( Drag )** : Camera Pan
+* **Shift + RMB ( Drag Vertical )** : Camera Zoom
 
 # Selection Interface
 
 * **LMB** : Select color space channel mask
+* **Wheel** : Cycle between channels
