@@ -1,6 +1,6 @@
 # Panel Square
 
-Panel Square is a Selector panel. Various sub panel shapes are available. 
+Panel Square is a Selector panel. Various Geometric Shapes are available. 
 
 # Geometric Shapes
 
@@ -21,10 +21,6 @@ Panel Square is a Selector panel. Various sub panel shapes are available.
     * **ALT + ( LMB or RMB )** : Select Pin color
     * **ALT + RMB + Drag** : Select and edit Pin color
 
-# Settings
-
-Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
-
 # Variations
 
 * **Harmony** : True
@@ -35,3 +31,7 @@ Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Inter
     * **Square** : HSV, HSL, HCY and ARD
     * **Diamond** : HSL
 * **Analyse** : True
+
+# Settings
+
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
