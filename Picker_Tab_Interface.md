@@ -17,25 +17,25 @@ Interface options for each section
 
 # Panel
 
-* **Mode** : Display mode
+* **Mode** : Panel mode
     * **Display : Fill** : Display a single block of color
-    * **Selector : Square** : Select color in a Square
-    * **Selector : Hue** : Select color with a Hue wheel and a geometric Shape
-    * **Selector : Gamut** : Select color with a Hue surface and a Gamut mask
-    * **Selector : Hexagon** : Select color with a Hexagon in SRGB
-    * **Selector : Luma** : Select color in YUV space
-    * **Mixer : Dot** : Mix colors with a matrix
-    * **Mixer : Mask** : Mix colors with custom masks
-* **Wheel Mode** : Wheel spacing between key colors ( Digital, Analog )
-* **Wheel Space** : Wheel color space and of sub panels ( HSV, HSL, HCY, ARD )
-* **Hue Shape** : Sub panel shape ( Triangle, Square, Diamond )
-* **Gamut Mask** : Gamut mask shape ( Full, Triangle, Square, Hexagon, Circle_1, Circle_2, None )
-* **Gamut Reset** : Reset the active gamut mask
-* **Dot Dimension** : Number of dots displayed
-* **Dot Edit** : Toggle the view of the dot panel pin colors
+    * **Selector : Square** : Select active color in a Square
+    * **Selector : Hue** : Select active color with a Hue wheel and a Shape
+    * **Selector : Gamut** : Select active color with a Hue wheel and a Gamut mask
+    * **Selector : Hexagon** : Select active color with a Hexagon
+    * **Selector : Luma** : Select active color in a Luma square
+    * **Mixer : Dot** : Mix colors in a matrix
+    * **Mixer : Mask** : Mix colors with custom Masks
+* **Wheel Mode** : Wheel hue spacing ( Digital, Analog )
+* **Wheel Space** : Wheel color space and sub panels ( HSV, HSL, HCY, ARD )
+* **Hue Shape** : Sub panel Shape ( Triangle, Square, Diamond )
+* **Gamut Mask** : Gamut mask ( Full, Triangle, Square, Hexagon, Circle_1, Circle_2, None )
+* **Gamut Reset** : Reset the active Gamut mask
+* **Dot Dimension** : Number of dots in the matrix
+* **Dot Edit** : Toggle the view of the dot panel Pin colors
 * **Mask Folder** : Select the mask set to display. The entries depend on the folder structure inside the "MASK" folder.
-* **Mask Edit** : Toggle the view of the mask panel pin colors
+* **Mask Edit** : Toggle the view of the mask panel Pin colors
 
 # Mixer
 
-* **Mode** : Mixer interpolation color space ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
+* **Mode** : Mixers interpolation color space excluding panel Mask ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
