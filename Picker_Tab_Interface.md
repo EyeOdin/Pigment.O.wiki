@@ -38,4 +38,4 @@ Interface options for each section
 
 # Mixer
 
-* **Mode** : Mixers interpolation color space excluding panel Mask ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
+* **Mode** : Mixers interpolation color space ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
