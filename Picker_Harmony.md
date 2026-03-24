@@ -14,11 +14,8 @@ Harmony is a generated color swatch that respects the color harmony rules. Harmo
 
 # Range Interaction
 
-* **Shift + LMB + Drag** : Adjust the hue range ( prevents miss clicks )
+* **Shift + LMB ( Drag )** : Adjust the hue range ( prevents miss clicks )
 
 # Settings
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_settings_interface.png)
-
-* **Harmony Rule** : Select harmony rule ( Analagous, Tetradic, Triadic, Complementary, Monochromatic )
-* **Edit** : Toggle edit mode
+Check [Tab Interface](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Tab_Interface) in the Settings.
