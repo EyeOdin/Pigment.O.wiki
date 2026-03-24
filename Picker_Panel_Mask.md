@@ -20,7 +20,7 @@ Panel Mask is a Mixer panel. Created to be a dynamic color mixing surface. Custo
 
 * **LMB ( Swipe Up )** : Apply pin color to Krita
 * **LMB ( Swipe Down )** : Save active color to pin
-* **ALT + LMB + Drag** : Set pin color alpha
+* **ALT + LMB ( Drag )** : Set pin color alpha
 * **RMB** : Pin menu
     * **APPLY** : Apply pin color to Krita
     * **SAVE** : Save active color to pin
