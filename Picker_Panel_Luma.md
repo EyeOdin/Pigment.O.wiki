@@ -1,6 +1,6 @@
 # Panel Luma
 
-Panel Luma is a Selector panel. The middle cross represents the neutral gray point of the components.
+Panel Luma is a Selector panel. The middle cross represents the neutral gray point of each color component.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/picker_panel_luma.png)
 
@@ -8,9 +8,9 @@ Panel Luma is a Selector panel. The middle cross represents the neutral gray poi
 
 * **LMB** : Select color
 * **SHIFT + LMB** : Select color with zoom
-* **CTRL + LMB + Drag** : Depth axis shift
-* **ALT + ( LMB or RMB )** : Select Pin color
-* **ALT + RMB + Drag** : Select and edit Pin color
+* **CTRL + LMB ( Drag )** : Depth axis shift
+* **ALT + LMB** : Select Pin color
+* **ALT + RMB ( Drag )** : Select and edit Pin color
 
 # Variations
 
