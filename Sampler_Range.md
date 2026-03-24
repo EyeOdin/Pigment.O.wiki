@@ -8,7 +8,7 @@ Split method Range will consider a custom color space volume.
 
 * **RMB** : Context menu
     * **Insert** : Insert mask into the active document
-    * **Clean** :  Clean sampler from previous masks
+    * **Clean** :  Clean sampler Display and Selection
 * **Shift + LMB ( Drag )** : Camera Pan
 * **Shift + RMB ( Drag Vertical )** : Camera Zoom
 
@@ -23,5 +23,5 @@ Split method Range will consider a custom color space volume.
 
 # Selection Interface
 
-* **LMB ( Drag )** : Move triangles to the desired range
-* **Shift + Ctrl + Alt + LMB** : Reset triangle selection
+* **LMB ( Drag )** : Move triangle edges to the desired range
+* **Shift + Ctrl + Alt + LMB** : Reset triangle selection to default
