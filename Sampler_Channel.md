@@ -1,6 +1,6 @@
 # Channel
 
-Split method Channel will consider the entire color space range. Totoal Ink Coverage channel can be added to the calculation and if there is a pixel going over the limit Red pixels will be shown.
+Split method Channel will consider the entire color space range. Total Ink Coverage channel can be added to the calculation and if there is a pixel going over the limit, Red pixels will be shown.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_channel.png)
 ![Picture](https://raw.githubusercontent.com/EyeOdin/Pigment.O/master/pigment_o/PREVIEWS/sampler_channel_tic_red.png)
