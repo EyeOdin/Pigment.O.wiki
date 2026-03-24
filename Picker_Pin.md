@@ -10,8 +10,8 @@ Pin is a small palette of colors. When the active color matches the pin it will 
 
 # Pin Interaction
 
-* **LMB + Drag_UP** : Apply pin color to Krita
-* **LMB + Drag_Down** : Save active color to pin
+* **LMB ( Swipe Up )** : Apply pin color to Krita
+* **LMB ( Swipe Down )** : Save active color to pin
 * **RMB** : Pin menu
     * **APPLY** : Apply pin color to Krita
     * **SAVE** : Save active color to pin
