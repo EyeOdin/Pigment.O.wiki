@@ -13,13 +13,13 @@ Panel Square is a Selector panel.
 
 * **LMB** : Select color
 * **SHIFT + LMB** : Select color with zoom
-* **CTRL + LMB + Drag** : Hue axis shift
-* **ALT + ( LMB or RMB )** : Select Pin color
-* **ALT + RMB + Drag** : Select and edit Pin color
+* **CTRL + LMB ( Drag )** : Hue axis shift
+* **ALT + LMB** : Select Pin color
+* **ALT + RMB ( Drag )** : Select and edit Pin color
 
 # Variations
 
 * **Harmony** : False
 * **Wheel** : False
-* **Space** : HSV, HSL, HCY and ARD
+* **Space** : HSV, HSL, HCY, ARD
 * **Analyse** : True
