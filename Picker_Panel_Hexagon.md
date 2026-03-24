@@ -8,9 +8,9 @@ Panel Hexagon is a Selector panel. It is a slice of the SRGB cube. Lines represe
 
 * **LMB** : Select color
 * **SHIFT + LMB** : Select color with zoom
-* **CTRL + LMB + Drag** : Depth axis shift
-* **ALT + ( LMB or RMB )** : Select Pin color
-* **ALT + RMB + Drag** : Select and edit Pin color
+* **CTRL + LMB ( Drag )** : Depth axis shift
+* **ALT + LMB** : Select Pin color
+* **ALT + RMB ( Drag )** : Select and edit Pin color
 
 # Variations
 
