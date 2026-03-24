@@ -84,6 +84,7 @@ After installation the dockers will present them selves:
 * **Split Method** : Color split method
     * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_Channel)** : Split colors by color space
     * **[Range](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_Range)** : Split colors by color range
+    * **[LUT](https://github.com/EyeOdin/Pigment.O/wiki/Sampler_LUT)** : Modifiy colors by using a LUT
 * **Mask Generate** : Generate maps for the active document
 * **Mask Insert** : Insert local selection mask into active layer
 * **Settings** : Opens the settings dialog
