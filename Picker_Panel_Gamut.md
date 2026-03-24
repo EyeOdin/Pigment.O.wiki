@@ -18,20 +18,26 @@ Panel Gamut is a Selector panel. Various Gamut Masks are available.
     * **LMB** : Select hue
     * **SHIFT + LMB** : Snap by 1 degree
     * **CTRL + LMB** : Snap by 5 degree
-* **GAMUT** : Gamut section
+* **GAMUT** : Gamut mask section
     * **LMB** : Select color
     * **SHIFT + LMB** : Select color with zoom
-    * **CTRL + LMB + Drag** : Value axis shift
-    * **ALT + ( LMB or RMB )** : Select Pin color ( includes mask pin )
-    * **ALT + RMB + Drag** : Select and edit Pin color ( includes mask pin )
-    * **SHIFT + CTRL + ALT + LMB + Drag** : Rotate the mask
+    * **CTRL + LMB ( Drag )** : Value axis shift
+    * **ALT + LMB** : Select Pin color ( includes mask pins )
+    * **ALT + RMB ( Drag )** : Select and edit Pin color ( includes mask pins )
+    * **SHIFT + CTRL + ALT + LMB ( Drag )** : Rotate the mask
 
 # Variations
 
-* **Harmony** : True
-* **Wheel** : Digital and Analog
-* **Space** : HSV, HSL, HCY and ARD
-* **Analyse** : True
+* **Wheel** : Hue circle section
+    * **Harmony** : True
+    * **Wheel** : True
+    * **Space** : HSV, HSL, HCY, ARD
+    * **Analyse** : False
+* **Gamut** : Gamut mask section
+    * **Harmony** : True
+    * **Wheel** : True
+    * **Space** : HSV, HSL, HCY, ARD
+    * **Analyse** : True
 
 # Settings
 
