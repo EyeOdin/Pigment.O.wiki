@@ -1,6 +1,6 @@
-# Panel Square
+# Panel Hue
 
-Panel Square is a Selector panel. Various Geometric Shapes are available. 
+Panel Hue is a Selector panel. Various Geometric Shapes are available. 
 
 # Geometric Shape
 
