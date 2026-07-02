@@ -1,4 +1,4 @@
-# Panel Dot
+# Panel Plane
 
 Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 
@@ -24,3 +24,4 @@ Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 * **Wheel** : False
 * **Space** : Mixer
 * **Analyse** : False
+
