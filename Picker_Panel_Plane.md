@@ -16,7 +16,7 @@ Panel Dot is a Mixer panel. Idealized for skin tone mixing.
 
 * **LMB x2** : Save color to the corner
 * **CTRL + LMB** : Save color to the corner
-* **ALT + LMB (Drag)** : Swap color between cormers
+* **ALT + LMB (Drag)** : Swap color between corners
 
 # Variations
 
