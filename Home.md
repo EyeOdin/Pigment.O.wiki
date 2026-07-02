@@ -35,7 +35,7 @@ After installation the dockers will present them selves:
     * **[Selector : Gamut](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Gamut)**
     * **[Selector : Hexagon](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Hexagon)**
     * **[Selector : Luma](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Luma)**
-    * **[Mixer : Dot](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Dot)**
+    * **[Mixer : Plane](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Plane)**
     * **[Mixer : Mask](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Panel_Mask)**
 * **[Channel](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Channel)** : Color space sliders ( GRAY, SRGB, LRGB, CMYK, RYB, YUV, HSV, HSL, HCY, ARD, XYZ, XYY, LAB, LCH )
 * **[Mixer](https://github.com/EyeOdin/Pigment.O/wiki/Picker_Mixer)** : Linear interpolation between colors ( Kelvin, Pole, Linear )
